@@ -28,6 +28,8 @@ class Catalogo:
     def __cargar(self):
         for d in self.__repos["carreras"].cargar():
             carrera = Carrera(d["nombre"])
+            for n in d.get("sabados", []):
+                carrera.mostrarMallaCurricular().permitirSabado(n, True)
             for nivel, lista in d.get("niveles", {}).items():
                 for a in lista:
                     carrera.mostrarMallaCurricular().agregarAsignaturasNivel(int(nivel), Asignatura(
@@ -136,6 +138,8 @@ class Catalogo:
         return [d for d in self.__docentes if d.imparte(carrera, asignatura)]
 
     def salonesAptos(self, asignatura, paralelo):
+        if not asignatura.requiereSalon():
+            return []
         cupos = min(asignatura.cupos, paralelo.capacidadEstudiante)
         aptos = [s for s in self.__salones if s.estaDisponible() and s.validarCapacidad(cupos)
                  and asignatura.es_salon_apto(s)]
@@ -156,6 +160,13 @@ class Catalogo:
 
     def agregarAsignatura(self, carrera, nivel, asignatura):
         carrera.mostrarMallaCurricular().agregarAsignaturasNivel(nivel, asignatura)
+        self.guardar("carreras")
+
+    def definirSabado(self, carrera, nivel, valor):
+        if not valor and self.clasesUsando(lambda m: m.carrera is carrera and m.nivel == nivel
+                                           and m.franjaHoraria.diaSemana == "Sábado"):
+            raise ValueError("Ese semestre ya tiene clases los sábados en horarios creados.")
+        carrera.mostrarMallaCurricular().permitirSabado(nivel, valor)
         self.guardar("carreras")
 
     def eliminarAsignatura(self, carrera, asignatura):
