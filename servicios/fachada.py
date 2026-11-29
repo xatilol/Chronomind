@@ -23,6 +23,26 @@ class FachadaChronomind:
     def cerrarSesion(self):
         self.__gestor = None
 
+    # ----- gestores académicos -----
+    def gestores(self):
+        return self.__autenticacion.gestores
+
+    def agregarGestor(self, usuario, nombre, clave):
+        self.__autenticacion.agregar(usuario, nombre, clave)
+
+    def cambiarClave(self, gestor, nueva, actual=""):
+        if gestor is self.__gestor and not gestor.verificarClave(actual or ""):
+            raise ValueError("La contraseña actual no es correcta.")
+        self.__autenticacion.cambiarClave(gestor, nueva)
+
+    def cambiarUsuario(self, gestor, nuevoUsuario):
+        self.__autenticacion.cambiarUsuario(gestor, nuevoUsuario)
+
+    def eliminarGestor(self, gestor):
+        if gestor is self.__gestor:
+            raise ValueError("No puede eliminar el gestor con el que inició sesión.")
+        self.__autenticacion.eliminar(gestor)
+
     @property
     def gestor(self):
         return self.__gestor
@@ -45,10 +65,12 @@ class FachadaChronomind:
         return self.__catalogo.registroActividad.entradas
 
     # ----- materias -----
-    def guardarMateria(self, carrera, nivel, nombre, horasSemestre, cupos, requiereLab,
-                       equipos, tipoEquipo, asignatura=None):
-        requisito = FabricaRequisitos.crear({"tipo": "laboratorio", "equiposMinimos": equipos,
-                                             "tipoEquipo": tipoEquipo} if requiereLab else {"tipo": "aula"})
+    def guardarMateria(self, carrera, nivel, nombre, horasSemestre, cupos, modalidad, equipos, tipoEquipo, asignatura=None):
+        """modalidad: 'aula', 'laboratorio' o 'virtual'."""
+        datos = {"tipo": modalidad}
+        if modalidad == "laboratorio":
+            datos.update({"equiposMinimos": equipos, "tipoEquipo": tipoEquipo})
+        requisito = FabricaRequisitos.crear(datos)
         if asignatura is None:
             nueva = Asignatura(self.__catalogo.siguienteIdAsignatura(carrera, nivel), nombre,
                                horasSemestre, requisito, cupos)
@@ -60,6 +82,12 @@ class FachadaChronomind:
         asignatura.requisito_espacio = requisito
         self.__catalogo.guardar("carreras")
         return asignatura
+
+    def tieneSabado(self, carrera, nivel):
+        return carrera.mostrarMallaCurricular().tieneSabado(nivel)
+
+    def definirSabado(self, carrera, nivel, valor):
+        self.__catalogo.definirSabado(carrera, nivel, valor)
 
     def eliminarMateria(self, carrera, asignatura):
         self.__catalogo.eliminarAsignatura(carrera, asignatura)
