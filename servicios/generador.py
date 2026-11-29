@@ -52,6 +52,8 @@ class GeneradorHorarios:
                 advertencias.append(f"{etiqueta} · {asignatura.nombreAsignatura}: no tiene docente vinculado.")
                 continue
             salones = self.__catalogo.salonesAptos(asignatura, horario.paralelo)
+            if not asignatura.requiereSalon():
+                salones = [None]  # materia virtual: solo ocupa horario
             if not salones:
                 advertencias.append(f"{etiqueta} · {asignatura.nombreAsignatura}: no hay salón apto "
                                     f"({asignatura.requisito_espacio.obtener_descripcion()}).")
@@ -68,11 +70,13 @@ class GeneradorHorarios:
                                     f"(sin espacio libre de docente/salón).")
 
     def __ubicar(self, horario, asignatura, docentes, salones, duracion, estrategia, indice, usados):
-        dias = estrategia.ordenDias(indice)
+        dias = estrategia.ordenDias(indice, horario.diasPermitidos())
         dias = [d for d in dias if d not in usados] + [d for d in dias if d in usados]
         for dia in dias:
             for inicio in estrategia.ordenHoras(duracion):
                 franja = FranjaHoraria(dia, inicio, inicio + duracion)
+                if franja.cruzaAlmuerzo():
+                    continue
                 for docente in sorted(docentes, key=lambda d: d.horas):
                     if not docente.comprobarDisponibilidad(franja):
                         continue
@@ -85,3 +89,4 @@ class GeneradorHorarios:
                         usados.add(dia)
                         return True
         return False
+
