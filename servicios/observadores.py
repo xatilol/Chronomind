@@ -31,6 +31,6 @@ class RegistroActividad(Observador):
         texto = (f"{datetime.now():%H:%M:%S} | {accion}: {datos.asignatura.nombreAsignatura} "
                  f"({datos.carrera.nombre} N{datos.nivel} '{datos.paralelo.letraParalelo}') "
                  f"{f.diaSemana} {f.horaInicio}-{f.horaFin} | {datos.docente.nombreCompleto} | "
-                 f"{datos.salon.nombreSalon}")
+                 f"{datos.nombreSalon}")
         self.__entradas.append(texto)
         del self.__entradas[:-self.LIMITE]
