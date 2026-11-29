@@ -20,8 +20,7 @@ class EditorHorario:
 
     def agregarClase(self, asignatura, docente, salon, dia, horaInicio, horaFin):
         franja = FranjaHoraria(dia, horaInicio, horaFin)
-        clase = self.__horario.agregarMateria(None, asignatura, docente, salon, franja,
-                                              self.__catalogo.horarios)
+        clase = self.__horario.agregarMateria(None, asignatura, docente, salon, franja, self.__catalogo.horarios)
         self.__cambios = True
         return clase
 
