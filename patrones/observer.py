@@ -28,3 +28,4 @@ class Sujeto:
     def notificar(self, evento, datos=None):
         for observador in list(self.__observadores):
             observador.actualizar(evento, datos)
+
