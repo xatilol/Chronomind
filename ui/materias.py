@@ -6,11 +6,16 @@ from ui.base import FUENTE, Pantalla, SelectorCarreraNivel, TablaObjetos, entero
 
 
 class PantallaMaterias(Pantalla):
+    MODALIDADES = {"Aula": "aula", "Laboratorio": "laboratorio", "Virtual (sin salón)": "virtual"}
+
     def construir(self):
         self.titulo("Materias", "Elija carrera y semestre. Las horas por semestre se reparten en "
                                 f"{Asignatura.SEMANAS_SEMESTRE} semanas.")
         self.selector = SelectorCarreraNivel(self.marco, self.fachada.carreras(), self.recargar)
-        self.selector.pack(anchor="w", pady=(0, 8))
+        self.selector.pack(anchor="w", pady=(0, 4))
+        self.varSabado = tk.BooleanVar(value=False)
+        ttk.Checkbutton(self.marco, text="Este semestre tiene clases los sábados", variable=self.varSabado,
+                        command=self.cambiarSabado).pack(anchor="w", pady=(0, 6))
         columnas = [("Código", 90), ("Materia", 380), ("H. semestre", 90), ("H. semana", 80),
                     ("Cupos", 60), ("Espacio", 230)]
         self.tabla = TablaObjetos(self.marco, columnas, alto=12)
@@ -28,9 +33,10 @@ class PantallaMaterias(Pantalla):
         self.etiquetaSemana = ttk.Label(izq, font=FUENTE)
         self.etiquetaSemana.grid(row=1, column=2, padx=8)
         self.varHoras.trace_add("write", lambda *a: self.actualizarSemana())
-        self.varLab = tk.BooleanVar(value=False)
-        ttk.Checkbutton(der, text="Requiere laboratorio", variable=self.varLab).grid(
-            row=0, column=0, columnspan=2, sticky="w", pady=3)
+        ttk.Label(der, text="Modalidad", font=FUENTE).grid(row=0, column=0, sticky="w", pady=3, padx=(0, 8))
+        self.cmbModalidad = ttk.Combobox(der, state="readonly", width=20, values=list(self.MODALIDADES))
+        self.cmbModalidad.current(0)
+        self.cmbModalidad.grid(row=0, column=1, sticky="w", pady=3)
         self.varEquipos = self.spin(der, "Equipos mínimos", 1, 1, 200, 1)
         self.entradaTipoEquipo = self.campo(der, "Tipo de equipo (opcional)", 2, 22)
         self.actualizarSemana()
@@ -51,7 +57,13 @@ class PantallaMaterias(Pantalla):
         except ValueError:
             self.etiquetaSemana.config(text="")
 
+    def cambiarSabado(self):
+        carrera, nivel, valor = self.selector.carrera(), self.selector.nivel(), self.varSabado.get()
+        if not self.intentar(lambda: self.fachada.definirSabado(carrera, nivel, valor)):
+            self.varSabado.set(not valor)
+
     def recargar(self):
+        self.varSabado.set(self.fachada.tieneSabado(self.selector.carrera(), self.selector.nivel()))
         malla = self.selector.carrera().mostrarMallaCurricular()
         self.tabla.cargar(malla.consultarAsignaturasNivel(self.selector.nivel()),
                           lambda a: (a.idAsignatura, a.nombreAsignatura, a.horasSemestre, a.horasSemanales,
@@ -65,8 +77,9 @@ class PantallaMaterias(Pantalla):
         self.entradaNombre.insert(0, a.nombreAsignatura)
         self.varHoras.set(str(a.horasSemestre))
         self.varCupos.set(str(a.cupos))
-        self.varLab.set(a.usaLaboratorio())
         requisito = a.requisito_espacio
+        tipo = requisito.a_diccionario()["tipo"]
+        self.cmbModalidad.set(next(n for n, v in self.MODALIDADES.items() if v == tipo))
         self.varEquipos.set(str(getattr(requisito, "equipos_minimos", 1)))
         self.entradaTipoEquipo.delete(0, "end")
         self.entradaTipoEquipo.insert(0, getattr(requisito, "tipo_equipo", ""))
@@ -75,7 +88,7 @@ class PantallaMaterias(Pantalla):
         self.fachada.guardarMateria(
             self.selector.carrera(), self.selector.nivel(), self.entradaNombre.get(),
             entero(self.varHoras.get(), "Las horas por semestre"), entero(self.varCupos.get(), "Los cupos"),
-            self.varLab.get(), entero(self.varEquipos.get(), "Los equipos mínimos"),
+            self.MODALIDADES[self.cmbModalidad.get()], entero(self.varEquipos.get(), "Los equipos mínimos"),
             self.entradaTipoEquipo.get(), asignatura)
         self.recargar()
 

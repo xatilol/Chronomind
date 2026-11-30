@@ -34,7 +34,7 @@ class PantallaGenerar(Pantalla):
         self.mostrarResumen()
 
     def mostrarResumen(self):
-        paralelos = self.fachada.catalogo.paralelosDe(self.selector.carrera(), self.selector.nivel())
+        paralelos = self.fachada.paralelosDe(self.selector.carrera(), self.selector.nivel())
         if paralelos:
             texto = "Paralelos de este semestre: " + ", ".join(
                 f"{p.letraParalelo} ({p.capacidadEstudiante})" for p in paralelos)

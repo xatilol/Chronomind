@@ -36,7 +36,7 @@ class PantallaEditor(Pantalla):
         self.cmbMateria.bind("<<ComboboxSelected>>", lambda e: self.alElegirMateria())
         self.cmbDocente = self.__combo(form, "Docente", 1, [], 36)
         self.cmbSalon = self.__combo(form, "Salón", 2, [], 36)
-        self.cmbDia = self.__combo(form, "Día", 3, list(FranjaHoraria.DIAS_LABORABLES), 12)
+        self.cmbDia = self.__combo(form, "Día", 3, list(h.diasPermitidos()), 12)
         self.cmbDia.current(0)
         self.varInicio = self.spin(form, "Hora inicio", 4, 7, 19, 7, 5)
         self.varFin = self.spin(form, "Hora fin", 5, 8, 20, 9, 5)
@@ -68,6 +68,8 @@ class PantallaEditor(Pantalla):
                          for d in self.fachada.docentesDe(self.horario.carrera, asignatura)}
         self.salones = {f"{s.nombreSalon} [{s.tipo}, cap. {s.capacidad}]": s
                         for s in self.fachada.salonesPara(asignatura, self.horario.paralelo)}
+        if not asignatura.requiereSalon():
+            self.salones = {"(Virtual: no usa salón)": None}
         self.cmbDocente["values"] = list(self.docentes)
         self.cmbSalon["values"] = list(self.salones)
         self.cmbDocente.set(next(iter(self.docentes), ""))
@@ -75,7 +77,7 @@ class PantallaEditor(Pantalla):
 
     def refrescar(self):
         self.grilla.mostrar(self.horario)
-        orden = {d: i for i, d in enumerate(FranjaHoraria.DIAS_LABORABLES)}
+        orden = {d: i for i, d in enumerate(FranjaHoraria.DIAS_SEMANA)}
         clases = sorted(self.horario.materias, key=lambda m: (orden[m.franjaHoraria.diaSemana],
                                                               m.franjaHoraria.horaInicio))
         self.tablaClases.cargar(clases, lambda m: (m.asignatura.nombreAsignatura, m.docente.nombreCompleto,

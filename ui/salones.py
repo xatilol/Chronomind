@@ -47,7 +47,7 @@ class PantallaSalones(Pantalla):
                 detalle = f"{s.cantidadEquipos}: {', '.join(s.tiposEquipos)}"
             return (s.tipo.capitalize(), s.idSalon, s.nombreSalon, s.capacidad, detalle,
                     "Sí" if s.disponible else "No")
-        self.tabla.cargar(self.fachada.catalogo.salones, fila)
+        self.tabla.cargar(self.fachada.salones(), fila)
 
     def anadir(self):
         def accion():

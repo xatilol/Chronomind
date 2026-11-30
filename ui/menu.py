@@ -11,6 +11,7 @@ class PantallaMenu(Pantalla):
         ("Docentes", "docentes"),
         ("Salones y laboratorios", "salones"),
         ("Paralelos", "paralelos"),
+        ("Gestores académicos (usuarios)", "gestores"),
     ]
 
     def construir(self):

@@ -30,7 +30,7 @@ class PantallaDocentes(Pantalla):
         disp = ttk.LabelFrame(der, text=" Disponibilidad (hora inicio - hora fin) ", padding=8)
         disp.pack(fill="x", pady=8)
         self.dispo = {}
-        for i, dia in enumerate(FranjaHoraria.DIAS_LABORABLES):
+        for i, dia in enumerate(FranjaHoraria.DIAS_SEMANA):
             activo, ini, fin = tk.BooleanVar(value=True), tk.StringVar(value="7"), tk.StringVar(value="20")
             ttk.Checkbutton(disp, text=dia, variable=activo, width=11).grid(row=i, column=0, sticky="w")
             ttk.Spinbox(disp, from_=7, to=19, width=4, textvariable=ini).grid(row=i, column=1)
@@ -61,7 +61,7 @@ class PantallaDocentes(Pantalla):
         self.recargar()
 
     def recargar(self):
-        self.tabla.cargar(self.fachada.catalogo.docentes,
+        self.tabla.cargar(self.fachada.docentes(),
                           lambda d: (d.idDocente, d.nombreCompleto, d.tituloGraduado, len(d.asignaturasImparte)))
 
     def recargarAsignaturas(self):

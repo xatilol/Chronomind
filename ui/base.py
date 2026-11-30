@@ -133,7 +133,12 @@ class GrillaHorario(tk.Frame):
     def mostrar(self, horario):
         for widget in self.winfo_children():
             widget.destroy()
-        dias = FranjaHoraria.DIAS_LABORABLES
+        columnas, filas = self.grid_size()
+        for c in range(columnas):
+            self.columnconfigure(c, weight=0, minsize=0)
+        for r in range(filas):
+            self.rowconfigure(r, weight=0, minsize=0)
+        dias = horario.diasPermitidos() if horario is not None else FranjaHoraria.DIAS_LABORABLES
         horas = range(FranjaHoraria.HORA_MIN, FranjaHoraria.HORA_MAX)
         tk.Label(self, text="Hora", font=("Segoe UI", 9, "bold"), bg="#e8e8e8").grid(
             row=0, column=0, sticky="nsew", padx=1, pady=1)
@@ -151,15 +156,20 @@ class GrillaHorario(tk.Frame):
                 fila = franja.horaInicio - FranjaHoraria.HORA_MIN + 1
                 color = self.COLORES[sum(map(ord, materia.asignatura.idAsignatura)) % len(self.COLORES)]
                 texto = (f"{materia.asignatura.nombreAsignatura}\n{materia.docente.nombreCompleto}\n"
-                         f"{materia.salon.nombreSalon}")
+                         f"{materia.nombreSalon}")
                 tk.Label(self, text=texto, bg=color, font=("Segoe UI", 7), wraplength=125,
                          justify="center").grid(row=fila, column=col, rowspan=franja.duracion,
                                                 sticky="nsew", padx=1, pady=1)
                 for k in range(franja.duracion):
                     ocupadas.add((fila + k, col))
-        for r in range(1, len(horas) + 1):
+        for r, hora in enumerate(horas, 1):
             for c in range(1, len(dias) + 1):
-                if (r, c) not in ocupadas:
+                if (r, c) in ocupadas:
+                    continue
+                if FranjaHoraria.ALMUERZO_INICIO <= hora < FranjaHoraria.ALMUERZO_FIN:
+                    tk.Label(self, text="Almuerzo", bg="#dddddd", fg="#666666",
+                             font=("Segoe UI", 8, "italic")).grid(row=r, column=c, sticky="nsew", padx=1, pady=1)
+                else:
                     tk.Label(self, bg="white").grid(row=r, column=c, sticky="nsew", padx=1, pady=1)
         for c in range(1, len(dias) + 1):
             self.columnconfigure(c, weight=1, minsize=128)

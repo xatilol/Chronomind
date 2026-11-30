@@ -23,7 +23,7 @@ class PantallaParalelos(Pantalla):
         self.recargar()
 
     def recargar(self):
-        paralelos = self.fachada.catalogo.paralelosDe(self.selector.carrera(), self.selector.nivel())
+        paralelos = self.fachada.paralelosDe(self.selector.carrera(), self.selector.nivel())
         self.tabla.cargar(paralelos, lambda p: (p.letraParalelo, p.capacidadEstudiante))
 
     def anadir(self):
