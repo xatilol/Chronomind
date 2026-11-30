@@ -32,5 +32,4 @@ class HorarioBuilder:
                   if c not in self.__datos]
         if faltan:
             raise ValueError("Falta indicar para el horario: " + ", ".join(faltan))
-        return HorarioCompleto(self.__datos["idHorario"], self.__datos["periodo"],
-                               self.__datos["nivel"], self.__datos["carrera"], self.__datos["paralelo"])
+        return HorarioCompleto(self.__datos["idHorario"], self.__datos["periodo"], self.__datos["nivel"], self.__datos["carrera"], self.__datos["paralelo"])
