@@ -1,6 +1,9 @@
 from dominio.malla_curricular import MallaCurricular
 
 
+# Composición
+# Encapsulamiento
+# Carrera con su malla curricular
 class Carrera:
     def __init__(self, nombre):
         self.nombre = nombre
@@ -16,9 +19,9 @@ class Carrera:
             raise ValueError("El nombre de la carrera no puede estar vacío.")
         self.__nombre = valor.strip()
 
-    # Método: mostrarMallaCurricular
     def mostrarMallaCurricular(self):
         return self.__mallaCurricular
 
     def a_diccionario(self):
-        return {"nombre": self.nombre, "niveles": self.__mallaCurricular.a_diccionario()}
+        return {"nombre": self.nombre, "niveles": self.__mallaCurricular.a_diccionario(),
+                "sabados": self.__mallaCurricular.nivelesConSabado}

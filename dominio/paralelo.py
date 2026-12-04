@@ -1,6 +1,8 @@
 from patrones.builder import HorarioBuilder
 
 
+# Encapsulamiento
+# Paralelo de un nivel de una carrera; crea su horario con HorarioBuilder
 class Paralelo:
     def __init__(self, letraParalelo, capacidadEstudiante, carrera, nivel):
         if type(letraParalelo) != str or letraParalelo.strip() == "":
@@ -34,13 +36,11 @@ class Paralelo:
             raise ValueError("La capacidad del paralelo debe ser un entero positivo.")
         self.__capacidadEstudiante = valor
 
-    # Método: validarLimiteEstudiantes
     def validarLimiteEstudiantes(self, cantidadEstudiantes):
         if type(cantidadEstudiantes) != int or cantidadEstudiantes < 0:
             raise ValueError("La cantidad de estudiantes debe ser un entero no negativo.")
         return cantidadEstudiantes <= self.__capacidadEstudiante
 
-    # Método: asignarParHorario
     def asignarParHorario(self, idHorario, periodo):
         return (HorarioBuilder().conId(idHorario).conPeriodo(periodo).conCarrera(self.carrera)
                 .conNivel(self.nivel).conParalelo(self).construir())

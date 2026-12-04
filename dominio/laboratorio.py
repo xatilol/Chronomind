@@ -1,6 +1,9 @@
 from dominio.salon import Salon
 
 
+# Herencia
+# Polimorfismo
+# Espacio con equipos; sobrescribe cumpleEquipos para validar tipo y cantidad
 class Laboratorio(Salon):
     def __init__(self, idSalon, nombreSalon, capacidad, tiposEquipos, cantidadEquipos, disponible=True):
         super().__init__(idSalon, nombreSalon, capacidad, disponible)
@@ -39,7 +42,6 @@ class Laboratorio(Salon):
     def tipo(self):
         return "laboratorio"
 
-    # Método: ComprobarCuentaEquipos
     def ComprobarCuentaEquipos(self, cantidadRequerida):
         if type(cantidadRequerida) != int or cantidadRequerida <= 0:
             raise ValueError("La cantidad requerida debe ser un entero positivo.")

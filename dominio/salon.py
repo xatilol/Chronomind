@@ -1,9 +1,10 @@
 from abc import ABC, abstractmethod
 
 
+# Interfaz
+# Principio de segregación de interfaces (ISP)
+# Contrato de todo espacio que se puede reservar
 class IReservable(ABC):
-    """Interfaz: todo espacio que se pueda reservar para una clase."""
-
     @abstractmethod
     def estaDisponible(self):
         pass
@@ -13,9 +14,13 @@ class IReservable(ABC):
         pass
 
 
+# Clase abstracta
+# Herencia
+# Polimorfismo
+# Principio de sustitución de Liskov (LSP)
+# Encapsulamiento
+# Base de Aula y Laboratorio; cada hija define su tipo y su descripción
 class Salon(IReservable, ABC):
-    """Clase abstracta base de los espacios físicos (aulas y laboratorios)."""
-
     def __init__(self, idSalon, nombreSalon, capacidad, disponible=True):
         if type(idSalon) != str or idSalon.strip() == "":
             raise ValueError("El código del salón no puede estar vacío.")
@@ -65,7 +70,6 @@ class Salon(IReservable, ABC):
         return cantidadEstudiantes <= self.__capacidad
 
     def cumpleEquipos(self, cantidad, tipoEquipo=None):
-        """Por defecto un salón no ofrece equipos; los laboratorios lo sobrescriben."""
         return False
 
     @property
@@ -82,6 +86,9 @@ class Salon(IReservable, ABC):
                 "capacidad": self.capacidad, "disponible": self.disponible}
 
 
+# Herencia
+# Polimorfismo
+# Aula convencional
 class Aula(Salon):
     @property
     def tipo(self):

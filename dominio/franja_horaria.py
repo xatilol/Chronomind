@@ -1,7 +1,11 @@
+# Encapsulamiento
+# Bloque de tiempo (día, hora de inicio y fin); las horas válidas van de 7 a 20
 class FranjaHoraria:
-    """Bloque de tiempo (día + hora de inicio y fin, en horas enteras)."""
-
     DIAS_LABORABLES = ("Lunes", "Martes", "Miércoles", "Jueves", "Viernes")
+    SABADO = "Sábado"
+    DIAS_SEMANA = DIAS_LABORABLES + (SABADO,)
+    ALMUERZO_INICIO = 12
+    ALMUERZO_FIN = 13
     HORA_MIN = 7
     HORA_MAX = 20
 
@@ -16,8 +20,8 @@ class FranjaHoraria:
 
     @diaSemana.setter
     def diaSemana(self, valor):
-        if valor not in self.DIAS_LABORABLES:
-            raise ValueError("Seleccione un día de lunes a viernes.")
+        if valor not in self.DIAS_SEMANA:
+            raise ValueError("Seleccione un día de lunes a sábado.")
         self.__diaSemana = valor
 
     @property
@@ -72,11 +76,13 @@ class FranjaHoraria:
         self.__horaInicio = horaInicio
         self.__horaFin = horaFin
 
-    # Método: generarBloqueHorario
     def generarBloqueHorario(self):
         return f"{self.diaSemana} | {self.horaInicio}:00 - {self.horaFin}:00 | {self.jornada}"
 
-    # Método: cruzaConOtroHorario
+    # El almuerzo (12:00 a 13:00) está reservado siempre
+    def cruzaAlmuerzo(self):
+        return self.horaInicio < self.ALMUERZO_FIN and self.ALMUERZO_INICIO < self.horaFin
+
     def cruzaConOtroHorario(self, otraFranja):
         if self.diaSemana != otraFranja.diaSemana:
             return False
@@ -86,6 +92,7 @@ class FranjaHoraria:
         return {"diaSemana": self.diaSemana, "horaInicio": self.horaInicio,
                 "horaFin": self.horaFin, "jornada": self.jornada}
 
+    # Constructor alternativo: crea la franja desde el diccionario leído del JSON
     @classmethod
     def desde_diccionario(cls, datos):
         return cls(datos["diaSemana"], datos["horaInicio"], datos["horaFin"], datos.get("jornada"))

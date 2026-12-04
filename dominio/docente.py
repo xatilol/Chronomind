@@ -3,8 +3,12 @@ from functools import singledispatchmethod
 from dominio.franja_horaria import FranjaHoraria
 
 
+# Encapsulamiento
+# Asociación
+# Sobrecarga de métodos
+# Docente con su disponibilidad y materias; comprobarDisponibilidad acepta una franja o día con horas
 class Docente:
-    DIAS_LABORABLES = FranjaHoraria.DIAS_LABORABLES
+    DIAS_SEMANA = FranjaHoraria.DIAS_SEMANA
 
     def __init__(self, idDocente, nombreDocente, apellidoDocente, tituloGraduado, disponibilidad=None):
         if (type(idDocente) != str or not idDocente.strip().isdigit()
@@ -19,7 +23,7 @@ class Docente:
         self.__horas = 0
         if disponibilidad is None:
             disponibilidad = [{"dia": d, "horaInicio": FranjaHoraria.HORA_MIN,
-                               "horaFin": FranjaHoraria.HORA_MAX} for d in self.DIAS_LABORABLES]
+                               "horaFin": FranjaHoraria.HORA_MAX} for d in self.DIAS_SEMANA]
         self.establecerDisponibilidad(disponibilidad)
 
     @property
@@ -78,8 +82,8 @@ class Docente:
         nuevos = []
         for bloque in bloques:
             dia, inicio, fin = bloque["dia"], bloque["horaInicio"], bloque["horaFin"]
-            if dia not in self.DIAS_LABORABLES:
-                raise ValueError("Seleccione un día de lunes a viernes.")
+            if dia not in self.DIAS_SEMANA:
+                raise ValueError("Seleccione un día de lunes a sábado.")
             FranjaHoraria.validarHoras(inicio, fin)
             nuevo = {"dia": dia, "horaInicio": inicio, "horaFin": fin}
             if nuevo in nuevos:
@@ -87,7 +91,6 @@ class Docente:
             nuevos.append(nuevo)
         self.__disponibilidad = nuevos
 
-    # Método: vincularAsignatura
     def vincularAsignatura(self, carrera, asignatura):
         if carrera.mostrarMallaCurricular().buscarAsignatura(asignatura.idAsignatura) is not asignatura:
             raise ValueError("La asignatura no pertenece a esa carrera.")
@@ -101,7 +104,6 @@ class Docente:
             if not (r["carrera"] is carrera and r["asignatura"] is asignatura)]
 
     def reemplazarVinculos(self, vinculos):
-        """vinculos: lista de tuplas (carrera, asignatura)."""
         self.__asignaturasImparte = []
         for carrera, asignatura in vinculos:
             self.vincularAsignatura(carrera, asignatura)
@@ -112,11 +114,10 @@ class Docente:
                 return True
         return False
 
-    # Método: comprobarDisponibilidad (sobrecargado: por franja o por día + horas)
     @singledispatchmethod
     def comprobarDisponibilidad(self, dia, horaInicio=None, horaFin=None):
-        if dia not in Docente.DIAS_LABORABLES:
-            raise ValueError("Seleccione un día de lunes a viernes.")
+        if dia not in Docente.DIAS_SEMANA:
+            raise ValueError("Seleccione un día de lunes a sábado.")
         FranjaHoraria.validarHoras(horaInicio, horaFin)
         for hora in range(horaInicio, horaFin):
             if not any(b["dia"] == dia and b["horaInicio"] <= hora and hora + 1 <= b["horaFin"]
@@ -128,7 +129,6 @@ class Docente:
     def _(self, franja):
         return self.comprobarDisponibilidad(franja.diaSemana, franja.horaInicio, franja.horaFin)
 
-    # Método: acumularHorasDadas
     def acumularHorasDadas(self, cantidad):
         if type(cantidad) != int or cantidad <= 0:
             raise ValueError("La cantidad de horas debe ser un entero positivo.")
