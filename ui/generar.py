@@ -4,7 +4,12 @@ from tkinter import messagebox, ttk
 from ui.base import FUENTE, Pantalla, SelectorCarreraNivel
 
 
+# Herencia
+# Polimorfismo
+# Clase hija de Pantalla: creación automática de horarios.
 class PantallaGenerar(Pantalla):
+    # Polimorfismo
+    # Método que sobrescribe el abstracto: dibuja las opciones de generación.
     def construir(self):
         self.titulo("Crear horario automático", "Se genera un horario por cada paralelo del semestre, "
                                                 "sin choques de docente, salón ni paralelo.")
@@ -30,9 +35,10 @@ class PantallaGenerar(Pantalla):
         ttk.Button(botones, text="Volver al menú", command=self.volverAlMenu).pack(side="left")
         ttk.Button(botones, text="Ver horarios creados", command=lambda: self.app.mostrar("horarios")).pack(
             side="right")
-        ttk.Button(botones, text="Generar horario", command=self.generar).pack(side="right", padx=8)
+        ttk.Button(botones, style="Acento.TButton", text="Generar horario", command=self.generar).pack(side="right", padx=8)
         self.mostrarResumen()
 
+    # Método que muestra los paralelos del semestre elegido.
     def mostrarResumen(self):
         paralelos = self.fachada.paralelosDe(self.selector.carrera(), self.selector.nivel())
         if paralelos:
@@ -42,12 +48,15 @@ class PantallaGenerar(Pantalla):
             texto = "Este semestre todavía no tiene paralelos (créelos en «Paralelos»)."
         self.etiquetaResumen.config(text=texto)
 
+    # Método que escribe el resultado en el cuadro de texto.
     def escribir(self, texto):
         self.salida.config(state="normal")
         self.salida.delete("1.0", "end")
         self.salida.insert("end", texto)
         self.salida.config(state="disabled")
 
+    # Patrón de comportamiento: Strategy
+    # Método que genera los horarios con la estrategia elegida y muestra el resultado.
     def generar(self):
         carrera, nivel = self.selector.carrera(), self.selector.nivel()
         periodo = self.entradaPeriodo.get()
@@ -56,6 +65,7 @@ class PantallaGenerar(Pantalla):
                                        "Ya hay horarios de este semestre y período. ¿Reemplazarlos?"):
                 return
 
+        # Función interna: ejecuta la operación y muestra los errores de validación.
         def accion():
             resultado = self.fachada.generarHorarios(carrera, nivel, periodo, self.cmbEstrategia.get())
             texto = f"Se generaron {len(resultado.horarios)} horario(s).\n\n"
