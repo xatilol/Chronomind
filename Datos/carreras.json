@@ -1,0 +1,3657 @@
+[
+    {
+        "nombre": "Biología",
+        "niveles": {
+            "1": [
+                {
+                    "idAsignatura": "BIO-1-01",
+                    "nombreAsignatura": "Matemática Aplicada",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-1-02",
+                    "nombreAsignatura": "Física General",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-1-03",
+                    "nombreAsignatura": "Metodología de la Investigación",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-1-04",
+                    "nombreAsignatura": "Química Inorgánica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-1-05",
+                    "nombreAsignatura": "Biología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-1-06",
+                    "nombreAsignatura": "Cátedra Alfaro",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "2": [
+                {
+                    "idAsignatura": "BIO-2-01",
+                    "nombreAsignatura": "Cálculo",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-2-02",
+                    "nombreAsignatura": "Funcionamiento de Sistemas Biológicos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-2-03",
+                    "nombreAsignatura": "Ecología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-2-04",
+                    "nombreAsignatura": "Química Orgánica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-2-05",
+                    "nombreAsignatura": "Zoología de Invertebrados",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-2-06",
+                    "nombreAsignatura": "Botánica General",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "3": [
+                {
+                    "idAsignatura": "BIO-3-01",
+                    "nombreAsignatura": "Planctonología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-3-02",
+                    "nombreAsignatura": "Genética y Evolución",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-3-03",
+                    "nombreAsignatura": "Estadística Descriptiva e Inferencial",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-3-04",
+                    "nombreAsignatura": "Química Analítica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-3-05",
+                    "nombreAsignatura": "Microbiología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-3-06",
+                    "nombreAsignatura": "Zoología de Vertebrados",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "4": [
+                {
+                    "idAsignatura": "BIO-4-01",
+                    "nombreAsignatura": "Parasitología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-4-02",
+                    "nombreAsignatura": "Biología del Desarrollo",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-4-03",
+                    "nombreAsignatura": "Bioquímica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-4-04",
+                    "nombreAsignatura": "Gestión Ambiental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-4-05",
+                    "nombreAsignatura": "Herramientas Digitales Aplicadas a la Biología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-4-06",
+                    "nombreAsignatura": "Sistemas de Información Geográfica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "5": [
+                {
+                    "idAsignatura": "BIO-5-01",
+                    "nombreAsignatura": "Bioética",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-5-02",
+                    "nombreAsignatura": "Dinámica de Poblaciones",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-5-03",
+                    "nombreAsignatura": "Investigación Aplicada: Diagnóstico y Línea Base",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-5-04",
+                    "nombreAsignatura": "Ictiología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-5-05",
+                    "nombreAsignatura": "Malacología y Carcinología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-5-06",
+                    "nombreAsignatura": "Oceanografía Física y Geológica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "6": [
+                {
+                    "idAsignatura": "BIO-6-01",
+                    "nombreAsignatura": "Sistemas de Calidad Total",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-6-02",
+                    "nombreAsignatura": "Biología Pesquera",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-6-03",
+                    "nombreAsignatura": "Investigación Aplicada: Observación y Monitoreo",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-6-04",
+                    "nombreAsignatura": "Acuicultura",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-6-05",
+                    "nombreAsignatura": "Oceanografía Química",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-6-06",
+                    "nombreAsignatura": "Natación y Buceo Científico",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "7": [
+                {
+                    "idAsignatura": "BIO-7-01",
+                    "nombreAsignatura": "Oceanografía Biológica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-7-02",
+                    "nombreAsignatura": "Piscicultura",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-7-03",
+                    "nombreAsignatura": "Investigación Aplicada: Diseño Experimental y No Experimental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-7-04",
+                    "nombreAsignatura": "Biología Molecular",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-7-05",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Diseño",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "8": [
+                {
+                    "idAsignatura": "BIO-8-01",
+                    "nombreAsignatura": "Gestión Pesquera",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-8-02",
+                    "nombreAsignatura": "Procesamiento de Recursos Bioacuáticos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-8-03",
+                    "nombreAsignatura": "Biotecnología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-8-04",
+                    "nombreAsignatura": "Evaluación de Impacto Ambiental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "BIO-8-05",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Resultados e Informe",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "nombre": "Agroindustria",
+        "niveles": {
+            "1": [
+                {
+                    "idAsignatura": "AGR-1-01",
+                    "nombreAsignatura": "Cálculo Diferencial",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-02",
+                    "nombreAsignatura": "Metodología de la Investigación",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-03",
+                    "nombreAsignatura": "Cátedra Alfaro",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-04",
+                    "nombreAsignatura": "Química Inorgánica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-05",
+                    "nombreAsignatura": "Física",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-06",
+                    "nombreAsignatura": "Biología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "2": [
+                {
+                    "idAsignatura": "AGR-2-01",
+                    "nombreAsignatura": "Química Orgánica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-02",
+                    "nombreAsignatura": "Estadística",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-03",
+                    "nombreAsignatura": "Cálculo Integral",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-04",
+                    "nombreAsignatura": "Termodinámica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-05",
+                    "nombreAsignatura": "Biotecnología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-06",
+                    "nombreAsignatura": "Microbiología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "3": [
+                {
+                    "idAsignatura": "AGR-3-01",
+                    "nombreAsignatura": "Química Analítica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-02",
+                    "nombreAsignatura": "Mantenimiento y Seguridad Industrial",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-03",
+                    "nombreAsignatura": "Investigación Operativa",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-04",
+                    "nombreAsignatura": "Contabilidad General y de Costo",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-05",
+                    "nombreAsignatura": "Manejo de Materia Prima Animal y Vegetal",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-06",
+                    "nombreAsignatura": "Bromatología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "4": [
+                {
+                    "idAsignatura": "AGR-4-01",
+                    "nombreAsignatura": "Cálculos de Ingeniería",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-02",
+                    "nombreAsignatura": "Química de los Alimentos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-03",
+                    "nombreAsignatura": "Legislación Agroindustrial",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-04",
+                    "nombreAsignatura": "Gestión de la Producción",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-05",
+                    "nombreAsignatura": "Nutrición",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-06",
+                    "nombreAsignatura": "Industria de Frutas y Hortalizas",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "5": [
+                {
+                    "idAsignatura": "AGR-5-01",
+                    "nombreAsignatura": "Industrias Cárnicas",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-02",
+                    "nombreAsignatura": "Mecánica de Fluidos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-03",
+                    "nombreAsignatura": "Industrias de Grasas y Aceites",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-04",
+                    "nombreAsignatura": "Mercadeo y Comercialización",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-05",
+                    "nombreAsignatura": "Diseño Experimental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-06",
+                    "nombreAsignatura": "Industrias de Curtiembre, Madera y Papel",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "6": [
+                {
+                    "idAsignatura": "AGR-6-01",
+                    "nombreAsignatura": "Prácticas Comunitarias",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-02",
+                    "nombreAsignatura": "Industrias de Harinas y Balanceados",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-03",
+                    "nombreAsignatura": "Operaciones Unitarias",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-04",
+                    "nombreAsignatura": "Transferencia de Calor",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-05",
+                    "nombreAsignatura": "Industrias Lácteas",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-06",
+                    "nombreAsignatura": "Industrias Pesqueras y Acuícolas",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-07",
+                    "nombreAsignatura": "Industria de Fibras No Alimentarias",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "7": [
+                {
+                    "idAsignatura": "AGR-7-01",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Diseño",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-02",
+                    "nombreAsignatura": "Proyectos Agroindustriales",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-03",
+                    "nombreAsignatura": "Análisis Sensorial",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-04",
+                    "nombreAsignatura": "Industria de Bebidas y Licores",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-05",
+                    "nombreAsignatura": "Ingeniería de Procesos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-06",
+                    "nombreAsignatura": "Investigación y Desarrollo de Productos Agroindustriales",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-07",
+                    "nombreAsignatura": "Industria de Cacao y Café",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "8": [
+                {
+                    "idAsignatura": "AGR-8-01",
+                    "nombreAsignatura": "Práctica Preprofesional",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-02",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Resultados e Informe",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-03",
+                    "nombreAsignatura": "Envases y Embalajes",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-04",
+                    "nombreAsignatura": "Diseño de Plantas Agroindustriales",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-05",
+                    "nombreAsignatura": "Gestión de Calidad y Ambiental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "nombre": "Ingeniería Ambiental",
+        "niveles": {
+            "1": [
+                {
+                    "idAsignatura": "ING-1-01",
+                    "nombreAsignatura": "Biología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-1-02",
+                    "nombreAsignatura": "Física General",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-1-03",
+                    "nombreAsignatura": "Cálculo Diferencial",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-1-04",
+                    "nombreAsignatura": "Geología Ambiental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-1-05",
+                    "nombreAsignatura": "Cátedra Alfaro",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-1-06",
+                    "nombreAsignatura": "Botánica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "2": [
+                {
+                    "idAsignatura": "ING-2-01",
+                    "nombreAsignatura": "Química General",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-2-02",
+                    "nombreAsignatura": "Microbiología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-2-03",
+                    "nombreAsignatura": "Zoología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-2-04",
+                    "nombreAsignatura": "Cálculo Integral",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-2-05",
+                    "nombreAsignatura": "Física Aplicada",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "3": [
+                {
+                    "idAsignatura": "ING-3-01",
+                    "nombreAsignatura": "Dibujo Asistido por Computadora",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-3-02",
+                    "nombreAsignatura": "Ecuaciones Diferenciales",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-3-03",
+                    "nombreAsignatura": "Procesos Microbianos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-3-04",
+                    "nombreAsignatura": "Termodinámica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-3-05",
+                    "nombreAsignatura": "Oceanografía",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-3-06",
+                    "nombreAsignatura": "Química Ambiental I",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "4": [
+                {
+                    "idAsignatura": "ING-4-01",
+                    "nombreAsignatura": "Geografía y Geomorfología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-4-02",
+                    "nombreAsignatura": "Meteorología y Climatología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-4-03",
+                    "nombreAsignatura": "Química Ambiental II",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-4-04",
+                    "nombreAsignatura": "Estadística",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-4-05",
+                    "nombreAsignatura": "Ecología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "5": [
+                {
+                    "idAsignatura": "ING-5-01",
+                    "nombreAsignatura": "Metodología de la Investigación",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-5-02",
+                    "nombreAsignatura": "Operaciones Unitarias",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-5-03",
+                    "nombreAsignatura": "Biodiversidad",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-5-04",
+                    "nombreAsignatura": "Cartografía Automatizada y Topografía",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-5-05",
+                    "nombreAsignatura": "Ciencias del Suelo",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-5-06",
+                    "nombreAsignatura": "Derecho Ambiental y Ética Profesional",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "6": [
+                {
+                    "idAsignatura": "ING-6-01",
+                    "nombreAsignatura": "Diseño Experimental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-6-02",
+                    "nombreAsignatura": "Hidrología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-6-03",
+                    "nombreAsignatura": "Sistema de Información Geográfico",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-6-04",
+                    "nombreAsignatura": "Tecnología de Aguas Residuales",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-6-05",
+                    "nombreAsignatura": "Toxicología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-6-06",
+                    "nombreAsignatura": "Calidad de Agua",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-6-07",
+                    "nombreAsignatura": "Prácticas Laborales I",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "7": [
+                {
+                    "idAsignatura": "ING-7-01",
+                    "nombreAsignatura": "Prácticas Laborales II",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-7-02",
+                    "nombreAsignatura": "Agroecología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-7-03",
+                    "nombreAsignatura": "Control de la Contaminación Atmosférica y Sonora",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-7-04",
+                    "nombreAsignatura": "Manejo Costero Integrado",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-7-05",
+                    "nombreAsignatura": "Manejo del Bosque Tropical",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-7-06",
+                    "nombreAsignatura": "Manejo Integrado de Cuencas",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-7-07",
+                    "nombreAsignatura": "Restauración Ambiental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "8": [
+                {
+                    "idAsignatura": "ING-8-01",
+                    "nombreAsignatura": "Planificación y Ordenamiento Territorial",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-8-02",
+                    "nombreAsignatura": "Formulación y Evaluación de Proyectos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-8-03",
+                    "nombreAsignatura": "Economía de los Recursos Naturales y Análisis Territorial",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-8-04",
+                    "nombreAsignatura": "Evaluación Ambiental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-8-05",
+                    "nombreAsignatura": "Fuentes No Convencionales de Energía",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-8-06",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Diseño",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-8-07",
+                    "nombreAsignatura": "Práctica de Servicios Comunitarios",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "9": [
+                {
+                    "idAsignatura": "ING-9-01",
+                    "nombreAsignatura": "Biorremediación",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-9-02",
+                    "nombreAsignatura": "Manejo Integrado de Residuos Sólidos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-9-03",
+                    "nombreAsignatura": "Sistema de Gestión Ambiental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-9-04",
+                    "nombreAsignatura": "Auditoría Ambiental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-9-05",
+                    "nombreAsignatura": "Seguridad Laboral y Ocupacional",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ING-9-06",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Resultados e Informe",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "nombre": "Software",
+        "niveles": {
+            "1": [
+                {
+                    "idAsignatura": "SOF-1-01",
+                    "nombreAsignatura": "Fundamentos de la Ingeniería de Software",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-1-02",
+                    "nombreAsignatura": "Arquitectura del Computador",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-1-03",
+                    "nombreAsignatura": "Algoritmos y Lógica de Programación",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-1-04",
+                    "nombreAsignatura": "Álgebra Lineal",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-1-05",
+                    "nombreAsignatura": "Cátedra Alfaro",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "2": [
+                {
+                    "idAsignatura": "SOF-2-01",
+                    "nombreAsignatura": "Ingeniería de Requisitos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-2-02",
+                    "nombreAsignatura": "Sistemas Operativos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-2-03",
+                    "nombreAsignatura": "Programación Estructurada",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-2-04",
+                    "nombreAsignatura": "Matemática Discreta",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-2-05",
+                    "nombreAsignatura": "Administración Empresarial",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "3": [
+                {
+                    "idAsignatura": "SOF-3-01",
+                    "nombreAsignatura": "Modelado Orientado a Objetos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-3-02",
+                    "nombreAsignatura": "Redes de Computadoras",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-3-03",
+                    "nombreAsignatura": "Programación Orientada a Objetos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-3-04",
+                    "nombreAsignatura": "Estructura de Datos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-3-05",
+                    "nombreAsignatura": "Bases de Datos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "4": [
+                {
+                    "idAsignatura": "SOF-4-01",
+                    "nombreAsignatura": "Perspectiva de la Inteligencia Artificial",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-4-02",
+                    "nombreAsignatura": "Administración de Servidores",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-4-03",
+                    "nombreAsignatura": "Aplicaciones para el Cliente Web",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-4-04",
+                    "nombreAsignatura": "Administración de Bases de Datos Distribuidas",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-4-05",
+                    "nombreAsignatura": "Estadística para Ingeniería",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "5": [
+                {
+                    "idAsignatura": "SOF-5-01",
+                    "nombreAsignatura": "Arquitectura del Software",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-5-02",
+                    "nombreAsignatura": "Interfaz Humano - Computador",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-5-03",
+                    "nombreAsignatura": "Aplicación para el Servidor Web",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-5-04",
+                    "nombreAsignatura": "Minería de Datos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-5-05",
+                    "nombreAsignatura": "Modelado Ágil de Software",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "6": [
+                {
+                    "idAsignatura": "SOF-6-01",
+                    "nombreAsignatura": "Usabilidad y Accesibilidad",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-6-02",
+                    "nombreAsignatura": "Ciclos de Desarrollo de Software Seguro",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-6-03",
+                    "nombreAsignatura": "Aplicaciones Móviles Nativas",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-6-04",
+                    "nombreAsignatura": "Visualización de Datos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-6-05",
+                    "nombreAsignatura": "Metodología de Investigación",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "7": [
+                {
+                    "idAsignatura": "SOF-7-01",
+                    "nombreAsignatura": "Diseño Centrado en el Usuario",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-7-02",
+                    "nombreAsignatura": "Auditoría de Software",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-7-03",
+                    "nombreAsignatura": "Aplicaciones Móviles Híbridas",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-7-04",
+                    "nombreAsignatura": "Analítica de Negocios",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-7-05",
+                    "nombreAsignatura": "Diseño del Trabajo de Integración Curricular",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "8": [
+                {
+                    "idAsignatura": "SOF-8-01",
+                    "nombreAsignatura": "Gestión de Proyectos de Software",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-8-02",
+                    "nombreAsignatura": "Hacking Ético",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-8-03",
+                    "nombreAsignatura": "Integración e Implementación de Software",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-8-04",
+                    "nombreAsignatura": "Calidad de Software",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "SOF-8-05",
+                    "nombreAsignatura": "Desarrollo del Trabajo de Integración Curricular",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "nombre": "Tecnologías de la Información",
+        "niveles": {
+            "1": [
+                {
+                    "idAsignatura": "TEC-1-01",
+                    "nombreAsignatura": "Tecnologías de la Información",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-1-02",
+                    "nombreAsignatura": "Algoritmos y Programación",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-1-03",
+                    "nombreAsignatura": "Física General",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-1-04",
+                    "nombreAsignatura": "Álgebra Lineal",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-1-05",
+                    "nombreAsignatura": "Cátedra Alfaro",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-1-06",
+                    "nombreAsignatura": "Metodología de la Investigación",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "2": [
+                {
+                    "idAsignatura": "TEC-2-01",
+                    "nombreAsignatura": "Sistemas Operativos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-2-02",
+                    "nombreAsignatura": "Estructura de Datos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-2-03",
+                    "nombreAsignatura": "Sistemas Eléctricos y Electrónicos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-2-04",
+                    "nombreAsignatura": "Matemáticas Discretas",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-2-05",
+                    "nombreAsignatura": "Interfaces Humano - Computador",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "3": [
+                {
+                    "idAsignatura": "TEC-3-01",
+                    "nombreAsignatura": "Aplicación de Sistemas Operativos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-3-02",
+                    "nombreAsignatura": "Análisis y Diseño de Bases de Datos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-3-03",
+                    "nombreAsignatura": "Sistemas Digitales",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-3-04",
+                    "nombreAsignatura": "Programación Orientada a Objetos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-3-05",
+                    "nombreAsignatura": "Ingeniería de Requisitos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "4": [
+                {
+                    "idAsignatura": "TEC-4-01",
+                    "nombreAsignatura": "Sistemas de Comunicaciones",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-4-02",
+                    "nombreAsignatura": "Gestión de Bases de Datos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-4-03",
+                    "nombreAsignatura": "Estadística y Probabilidad",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-4-04",
+                    "nombreAsignatura": "Gobierno de Tecnologías de la Información",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-4-05",
+                    "nombreAsignatura": "Ingeniería de Software I",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-4-06",
+                    "nombreAsignatura": "Deontología Profesional",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "5": [
+                {
+                    "idAsignatura": "TEC-5-01",
+                    "nombreAsignatura": "Redes de Computadoras",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-5-02",
+                    "nombreAsignatura": "Minería de Datos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-5-03",
+                    "nombreAsignatura": "Aplicaciones Web I",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-5-04",
+                    "nombreAsignatura": "Gestión de Proyectos de Tecnologías de la Información",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-5-05",
+                    "nombreAsignatura": "Ingeniería de Software II",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "6": [
+                {
+                    "idAsignatura": "TEC-6-01",
+                    "nombreAsignatura": "Tecnologías de Conmutación y Enrutamiento",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-6-02",
+                    "nombreAsignatura": "Inteligencia de Negocios",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-6-03",
+                    "nombreAsignatura": "Aplicaciones Web II",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-6-04",
+                    "nombreAsignatura": "Seguridad de la Información",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-6-05",
+                    "nombreAsignatura": "Sistemas Corporativos de Gestión",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "7": [
+                {
+                    "idAsignatura": "TEC-7-01",
+                    "nombreAsignatura": "Administración de Servidores",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-7-02",
+                    "nombreAsignatura": "Inteligencia Artificial",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-7-03",
+                    "nombreAsignatura": "Aplicaciones Móviles",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-7-04",
+                    "nombreAsignatura": "Auditoría de Seguridad de la Información",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-7-05",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Diseño",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "8": [
+                {
+                    "idAsignatura": "TEC-8-01",
+                    "nombreAsignatura": "Sistemas Distribuidos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-8-02",
+                    "nombreAsignatura": "Integración de Sistemas y Plataformas",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-8-03",
+                    "nombreAsignatura": "Tecnologías de Información Emergentes",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-8-04",
+                    "nombreAsignatura": "Informática Forense",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "TEC-8-05",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Resultados e Informe",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "nombre": "Agronegocios",
+        "niveles": {
+            "1": [
+                {
+                    "idAsignatura": "AGR-1-01",
+                    "nombreAsignatura": "Biología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-02",
+                    "nombreAsignatura": "Matemática",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-03",
+                    "nombreAsignatura": "Química",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-04",
+                    "nombreAsignatura": "Introducción a los Agronegocios",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-05",
+                    "nombreAsignatura": "Cátedra Alfaro",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-06",
+                    "nombreAsignatura": "Investigación Aplicada a los Agronegocios",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "2": [
+                {
+                    "idAsignatura": "AGR-2-01",
+                    "nombreAsignatura": "Botánica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-02",
+                    "nombreAsignatura": "Estadística",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-03",
+                    "nombreAsignatura": "Agricultura Ecológica y Alternativa",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-04",
+                    "nombreAsignatura": "Matemática Financiera",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-05",
+                    "nombreAsignatura": "Economía Global",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-06",
+                    "nombreAsignatura": "Ciencias del Suelo",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "3": [
+                {
+                    "idAsignatura": "AGR-3-01",
+                    "nombreAsignatura": "Contabilidad Agropecuaria",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-02",
+                    "nombreAsignatura": "Administración de la Producción",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-03",
+                    "nombreAsignatura": "Legislación y Política Nacional",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-04",
+                    "nombreAsignatura": "Sistemas de Producción Pecuario y Acuícola",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-05",
+                    "nombreAsignatura": "Sistemas de Producción Agrícola",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-06",
+                    "nombreAsignatura": "Optimización del Riego",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "4": [
+                {
+                    "idAsignatura": "AGR-4-01",
+                    "nombreAsignatura": "Contabilidad Financiera",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-02",
+                    "nombreAsignatura": "Teoría Macro y Microeconomía",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-03",
+                    "nombreAsignatura": "Biotecnologías Agropecuarias",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-04",
+                    "nombreAsignatura": "Manejo Postcosecha",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-05",
+                    "nombreAsignatura": "Sistemas de Información Geográfica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-06",
+                    "nombreAsignatura": "Innovación, Emprendimiento y Liderazgo",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "5": [
+                {
+                    "idAsignatura": "AGR-5-01",
+                    "nombreAsignatura": "Economía Agrícola",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-02",
+                    "nombreAsignatura": "Modelo de Negocios",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-03",
+                    "nombreAsignatura": "Investigación de Mercados de Agro Biodiversidad",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-04",
+                    "nombreAsignatura": "Gerencia Financiera",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-05",
+                    "nombreAsignatura": "Sistemas Agro Industriales",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-06",
+                    "nombreAsignatura": "Agricultura de Precisión",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-07",
+                    "nombreAsignatura": "Práctica de Servicio Comunitario I",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "6": [
+                {
+                    "idAsignatura": "AGR-6-01",
+                    "nombreAsignatura": "Economía Popular y Solidaria",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-02",
+                    "nombreAsignatura": "Formulación y Evaluación de Proyectos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-03",
+                    "nombreAsignatura": "Alimentos y Bioproductos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-04",
+                    "nombreAsignatura": "Bioeconomía",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-05",
+                    "nombreAsignatura": "Técnicas de Negociación",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-06",
+                    "nombreAsignatura": "Desarrollo Rural y Territorio",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-07",
+                    "nombreAsignatura": "Prácticas de Servicio Comunitario II",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "7": [
+                {
+                    "idAsignatura": "AGR-7-01",
+                    "nombreAsignatura": "Prácticas Preprofesionales I",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-02",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Diseño",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-03",
+                    "nombreAsignatura": "Mercado de Valores",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-04",
+                    "nombreAsignatura": "Bioemprendimientos Sostenibles",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-05",
+                    "nombreAsignatura": "Planificación Estratégica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-06",
+                    "nombreAsignatura": "Agrocomercio Exterior",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "8": [
+                {
+                    "idAsignatura": "AGR-8-01",
+                    "nombreAsignatura": "Gestión del Talento Humano",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-02",
+                    "nombreAsignatura": "Gerencia de Proyectos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-03",
+                    "nombreAsignatura": "Sistemas Integrados de Gestión",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-04",
+                    "nombreAsignatura": "Marketing Agroalimentario",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-05",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Resultados e Informe",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-06",
+                    "nombreAsignatura": "Prácticas Preprofesionales II",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "nombre": "Agropecuaria",
+        "niveles": {
+            "1": [
+                {
+                    "idAsignatura": "AGR-1-01",
+                    "nombreAsignatura": "Biología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-02",
+                    "nombreAsignatura": "Metodología de la Investigación",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-03",
+                    "nombreAsignatura": "Química General",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-04",
+                    "nombreAsignatura": "Introducción a las Ciencias Agropecuarias",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-05",
+                    "nombreAsignatura": "Cátedra Alfaro",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-1-06",
+                    "nombreAsignatura": "Matemática",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "2": [
+                {
+                    "idAsignatura": "AGR-2-01",
+                    "nombreAsignatura": "Química Orgánica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-02",
+                    "nombreAsignatura": "Física",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-03",
+                    "nombreAsignatura": "Microbiología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-04",
+                    "nombreAsignatura": "Meteorología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-05",
+                    "nombreAsignatura": "Botánica General",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-2-06",
+                    "nombreAsignatura": "Zoología General",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "3": [
+                {
+                    "idAsignatura": "AGR-3-01",
+                    "nombreAsignatura": "Botánica Sistemática",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-02",
+                    "nombreAsignatura": "Topografía",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-03",
+                    "nombreAsignatura": "Anatomía y Fisiología Animal",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-04",
+                    "nombreAsignatura": "Ciencia del Suelo",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-05",
+                    "nombreAsignatura": "Sanidad Vegetal",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-3-06",
+                    "nombreAsignatura": "Economía Global",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "4": [
+                {
+                    "idAsignatura": "AGR-4-01",
+                    "nombreAsignatura": "Agroecología en Zonas Áridas y Húmedas",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-02",
+                    "nombreAsignatura": "Sistema de Información Geográfica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-03",
+                    "nombreAsignatura": "Genética y Fitomejoramiento",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-04",
+                    "nombreAsignatura": "Construcciones Agropecuarias",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-05",
+                    "nombreAsignatura": "Nutrición Vegetal",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-4-06",
+                    "nombreAsignatura": "Sanidad Animal",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "5": [
+                {
+                    "idAsignatura": "AGR-5-01",
+                    "nombreAsignatura": "Agroforestería",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-02",
+                    "nombreAsignatura": "Innovación, Emprendimiento y Liderazgo",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-03",
+                    "nombreAsignatura": "Sistemas de Riego y Drenaje",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-04",
+                    "nombreAsignatura": "Métodos Estadísticos y Diseño Experimental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-05",
+                    "nombreAsignatura": "Mecanización Agropecuaria",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-5-06",
+                    "nombreAsignatura": "Economía Agropecuaria",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "6": [
+                {
+                    "idAsignatura": "AGR-6-01",
+                    "nombreAsignatura": "Agricultura de Precisión",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-02",
+                    "nombreAsignatura": "Pastos y Forrajes",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-03",
+                    "nombreAsignatura": "Sistema de Producción Agrícola [Ciclo Corto]",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-04",
+                    "nombreAsignatura": "Sistema de Producción Agrícola [Ciclo Perenne]",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-05",
+                    "nombreAsignatura": "Manejo Postcosecha",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-06",
+                    "nombreAsignatura": "Fundamentos de la Agricultura Urbana y Periurbana",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-6-07",
+                    "nombreAsignatura": "Prácticas de Servicio Comunitario",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "7": [
+                {
+                    "idAsignatura": "AGR-7-01",
+                    "nombreAsignatura": "Nutrición Animal",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-02",
+                    "nombreAsignatura": "Mejoramiento Animal",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-03",
+                    "nombreAsignatura": "Sistema de Producción Pecuaria [Rumiantes]",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-04",
+                    "nombreAsignatura": "Sistema de Producción Pecuaria [Porcinos]",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-05",
+                    "nombreAsignatura": "Sistema de Producción Pecuaria [Especies Menores]",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-06",
+                    "nombreAsignatura": "Sistema de Producción Pecuaria [Avícola]",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-7-07",
+                    "nombreAsignatura": "Prácticas de Servicio Comunitario II",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "8": [
+                {
+                    "idAsignatura": "AGR-8-01",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Diseño",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-02",
+                    "nombreAsignatura": "Prácticas Preprofesionales I",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-03",
+                    "nombreAsignatura": "Biotecnología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-04",
+                    "nombreAsignatura": "Gestión Integral de la Calidad Agropecuaria",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-05",
+                    "nombreAsignatura": "Desarrollo Local",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-8-06",
+                    "nombreAsignatura": "Gestión Administrativa y Financiera Agropecuaria",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "9": [
+                {
+                    "idAsignatura": "AGR-9-01",
+                    "nombreAsignatura": "Sociología Rural",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-9-02",
+                    "nombreAsignatura": "Mercado y Comercialización Agropecuaria",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-9-03",
+                    "nombreAsignatura": "Marco Legal Agropecuario",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-9-04",
+                    "nombreAsignatura": "Diseño y Evaluación de Proyectos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-9-05",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Resultados e Informe",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "AGR-9-06",
+                    "nombreAsignatura": "Prácticas Preprofesionales II",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "nombre": "Alimentos",
+        "niveles": {
+            "1": [
+                {
+                    "idAsignatura": "ALI-1-01",
+                    "nombreAsignatura": "Química General",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-1-02",
+                    "nombreAsignatura": "Fundamento de Métodos Numéricos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-1-03",
+                    "nombreAsignatura": "Introducción a la Ciencia de los Alimentos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-1-04",
+                    "nombreAsignatura": "Biología",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-1-05",
+                    "nombreAsignatura": "Metodología de la Investigación",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-1-06",
+                    "nombreAsignatura": "Cátedra Alfaro",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "2": [
+                {
+                    "idAsignatura": "ALI-2-01",
+                    "nombreAsignatura": "Química Orgánica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-2-02",
+                    "nombreAsignatura": "Métodos Numéricos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-2-03",
+                    "nombreAsignatura": "Estadística",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-2-04",
+                    "nombreAsignatura": "Microbiología de los Alimentos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-2-05",
+                    "nombreAsignatura": "Lectura y Escritura de Textos Académicos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "3": [
+                {
+                    "idAsignatura": "ALI-3-01",
+                    "nombreAsignatura": "Química Analítica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-3-02",
+                    "nombreAsignatura": "Física I",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-3-03",
+                    "nombreAsignatura": "Dibujo Asistido por Computadora",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-3-04",
+                    "nombreAsignatura": "Bioquímica de los Alimentos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-3-05",
+                    "nombreAsignatura": "Legislación Alimentaria",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-3-06",
+                    "nombreAsignatura": "Análisis de los Alimentos I",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "4": [
+                {
+                    "idAsignatura": "ALI-4-01",
+                    "nombreAsignatura": "Física II",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-4-02",
+                    "nombreAsignatura": "Operaciones Unitarias I",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-4-03",
+                    "nombreAsignatura": "Seguridad e Higiene Industrial",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-4-04",
+                    "nombreAsignatura": "Biotecnología Alimentaria",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-4-05",
+                    "nombreAsignatura": "Análisis de los Alimentos II",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-4-06",
+                    "nombreAsignatura": "Ética Profesional",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "5": [
+                {
+                    "idAsignatura": "ALI-5-01",
+                    "nombreAsignatura": "Procesamiento de Frutas y Hortalizas",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-5-02",
+                    "nombreAsignatura": "Nutrición y Salud Alimentaria",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-5-03",
+                    "nombreAsignatura": "Operaciones Unitarias II",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-5-04",
+                    "nombreAsignatura": "Diseño Experimental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-5-05",
+                    "nombreAsignatura": "Seguridad e Inocuidad de los Alimentos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-5-06",
+                    "nombreAsignatura": "Contabilidad General y de Costos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "6": [
+                {
+                    "idAsignatura": "ALI-6-01",
+                    "nombreAsignatura": "Procesamiento de Lácteos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-6-02",
+                    "nombreAsignatura": "Aditivos Alimentarios",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-6-03",
+                    "nombreAsignatura": "Calidad Total",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-6-04",
+                    "nombreAsignatura": "Procesamiento de Cereales y Oleaginosas",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-6-05",
+                    "nombreAsignatura": "Toxicología de Alimentos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-6-06",
+                    "nombreAsignatura": "Ingeniería Económica",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "7": [
+                {
+                    "idAsignatura": "ALI-7-01",
+                    "nombreAsignatura": "Procesamiento de Cárnicos y Bioacuáticos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-7-02",
+                    "nombreAsignatura": "Ingeniería de Proceso de Alimentos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-7-03",
+                    "nombreAsignatura": "Procesamiento de Productos No Tradicionales",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-7-04",
+                    "nombreAsignatura": "Envases, Embalajes y Transporte de Alimentos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-7-05",
+                    "nombreAsignatura": "Análisis Sensorial de Alimentos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-7-06",
+                    "nombreAsignatura": "Elaboración de Trabajo de Titulación",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-7-07",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Diseño",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ],
+            "8": [
+                {
+                    "idAsignatura": "ALI-8-01",
+                    "nombreAsignatura": "Mercadeo y Comercialización",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-8-02",
+                    "nombreAsignatura": "Formulación y Evaluación de Proyectos de Inversión",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-8-03",
+                    "nombreAsignatura": "Desarrollo de Nuevos Productos",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-8-04",
+                    "nombreAsignatura": "Gestión Ambiental",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-8-05",
+                    "nombreAsignatura": "Distribución de Plantas Alimentarias",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-8-06",
+                    "nombreAsignatura": "Desarrollo Local y Emprendimiento",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                },
+                {
+                    "idAsignatura": "ALI-8-07",
+                    "nombreAsignatura": "Trabajo de Integración Curricular: Fase de Resultados e Informe",
+                    "horasSemestre": 64,
+                    "cupos": 35,
+                    "requisito": {
+                        "tipo": "aula"
+                    }
+                }
+            ]
+        }
+    }
+]
