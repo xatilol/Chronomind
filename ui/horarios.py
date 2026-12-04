@@ -3,7 +3,12 @@ from tkinter import messagebox, ttk
 from ui.base import FUENTE, GrillaHorario, Pantalla, TablaObjetos
 
 
+# Herencia
+# Polimorfismo
+# Clase hija de Pantalla: lista y visualización de los horarios creados.
 class PantallaHorarios(Pantalla):
+    # Polimorfismo
+    # Método que sobrescribe el abstracto: dibuja la lista y la grilla de horarios.
     def construir(self):
         self.titulo("Horarios creados")
         izq = ttk.Frame(self.marco)
@@ -25,11 +30,13 @@ class PantallaHorarios(Pantalla):
         self.grilla.mostrar(None)
         self.recargar()
 
+    # Método que recarga la lista de horarios.
     def recargar(self):
         self.tabla.cargar(self.fachada.horarios(),
                           lambda h: (h.carrera.nombre, h.nivel, h.paralelo.letraParalelo, h.periodo,
                                      h.horasFaltantes()))
 
+    # Método que dibuja el horario elegido.
     def mostrar(self):
         h = self.tabla.seleccionado()
         if h is None:
@@ -38,17 +45,20 @@ class PantallaHorarios(Pantalla):
                                   f"{h.paralelo.letraParalelo} · Período {h.periodo}")
         self.grilla.mostrar(h)
 
+    # Método que devuelve el horario elegido o avisa si no hay.
     def elegido(self):
         h = self.tabla.seleccionado()
         if h is None:
             messagebox.showinfo("Elija un horario", "Seleccione un horario de la lista.")
         return h
 
+    # Método que abre el editor manual del horario elegido.
     def modificar(self):
         h = self.elegido()
         if h is not None:
             self.app.mostrar("editor", horario=h)
 
+    # Método que elimina el horario elegido.
     def eliminar(self):
         h = self.elegido()
         if h is not None and messagebox.askyesno("Eliminar", f"¿Eliminar el horario {h.idHorario}?"):
@@ -56,6 +66,7 @@ class PantallaHorarios(Pantalla):
             self.grilla.mostrar(None)
             self.recargar()
 
+    # Método que verifica si hay choques entre horarios.
     def conflictos(self):
         choques = self.fachada.verificarConflictos()
         if choques:
@@ -63,6 +74,8 @@ class PantallaHorarios(Pantalla):
         else:
             messagebox.showinfo("Conflictos", "No hay choques de docente, salón ni paralelo.")
 
+    # Patrón de comportamiento: Observer
+    # Método que muestra el registro de cambios (lo llena el Observer).
     def actividad(self):
         entradas = self.fachada.registroActividad()
         messagebox.showinfo("Registro de cambios (esta sesión)",
