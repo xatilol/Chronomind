@@ -5,9 +5,14 @@ from dominio.asignatura import Asignatura
 from ui.base import FUENTE, Pantalla, SelectorCarreraNivel, TablaObjetos, entero
 
 
+# Herencia
+# Polimorfismo
+# Clase hija de Pantalla: gestión de materias (horas, cupos, modalidad y sábado).
 class PantallaMaterias(Pantalla):
     MODALIDADES = {"Aula": "aula", "Laboratorio": "laboratorio", "Virtual (sin salón)": "virtual"}
 
+    # Polimorfismo
+    # Método que sobrescribe el abstracto: dibuja la tabla y el formulario de materias.
     def construir(self):
         self.titulo("Materias", "Elija carrera y semestre. Las horas por semestre se reparten en "
                                 f"{Asignatura.SEMANAS_SEMESTRE} semanas.")
@@ -44,12 +49,13 @@ class PantallaMaterias(Pantalla):
         botones = ttk.Frame(self.marco)
         botones.pack(fill="x")
         ttk.Button(botones, text="Volver al menú", command=self.volverAlMenu).pack(side="left")
-        ttk.Button(botones, text="Eliminar", command=self.eliminar).pack(side="right")
+        ttk.Button(botones, style="Peligro.TButton", text="Eliminar", command=self.eliminar).pack(side="right")
         ttk.Button(botones, text="Guardar cambios de la fila elegida", command=self.guardarCambios).pack(
             side="right", padx=8)
-        ttk.Button(botones, text="Añadir materia nueva", command=self.anadir).pack(side="right")
+        ttk.Button(botones, style="Acento.TButton", text="Añadir materia nueva", command=self.anadir).pack(side="right")
         self.recargar()
 
+    # Método que muestra las horas por semana según las horas del semestre.
     def actualizarSemana(self):
         try:
             horas = int(self.varHoras.get())
@@ -57,11 +63,13 @@ class PantallaMaterias(Pantalla):
         except ValueError:
             self.etiquetaSemana.config(text="")
 
+    # Método que activa o desactiva el sábado del semestre elegido.
     def cambiarSabado(self):
         carrera, nivel, valor = self.selector.carrera(), self.selector.nivel(), self.varSabado.get()
         if not self.intentar(lambda: self.fachada.definirSabado(carrera, nivel, valor)):
             self.varSabado.set(not valor)
 
+    # Método que recarga la tabla con las materias del semestre.
     def recargar(self):
         self.varSabado.set(self.fachada.tieneSabado(self.selector.carrera(), self.selector.nivel()))
         malla = self.selector.carrera().mostrarMallaCurricular()
@@ -69,6 +77,7 @@ class PantallaMaterias(Pantalla):
                           lambda a: (a.idAsignatura, a.nombreAsignatura, a.horasSemestre, a.horasSemanales,
                                      a.cupos, a.requisito_espacio.obtener_descripcion()))
 
+    # Método que pasa los datos de la materia elegida al formulario.
     def cargarFormulario(self):
         a = self.tabla.seleccionado()
         if a is None:
@@ -84,6 +93,8 @@ class PantallaMaterias(Pantalla):
         self.entradaTipoEquipo.delete(0, "end")
         self.entradaTipoEquipo.insert(0, getattr(requisito, "tipo_equipo", ""))
 
+    # Encapsulamiento
+    # Método privado que envía los datos del formulario a la fachada.
     def __guardar(self, asignatura):
         self.fachada.guardarMateria(
             self.selector.carrera(), self.selector.nivel(), self.entradaNombre.get(),
@@ -92,9 +103,11 @@ class PantallaMaterias(Pantalla):
             self.entradaTipoEquipo.get(), asignatura)
         self.recargar()
 
+    # Método que añade una materia nueva.
     def anadir(self):
         self.intentar(lambda: self.__guardar(None))
 
+    # Método que guarda los cambios de la materia elegida.
     def guardarCambios(self):
         a = self.tabla.seleccionado()
         if a is None:
@@ -102,6 +115,7 @@ class PantallaMaterias(Pantalla):
             return
         self.intentar(lambda: self.__guardar(a))
 
+    # Método que elimina la materia elegida.
     def eliminar(self):
         a = self.tabla.seleccionado()
         if a is None:
