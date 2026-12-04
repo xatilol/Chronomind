@@ -1,1 +1,52 @@
-[]
+[
+    {
+        "tipo": "aula",
+        "idSalon": "A101",
+        "nombreSalon": "Aula A-101",
+        "capacidad": 40,
+        "disponible": true
+    },
+    {
+        "tipo": "aula",
+        "idSalon": "A102",
+        "nombreSalon": "Aula A-102",
+        "capacidad": 40,
+        "disponible": true
+    },
+    {
+        "tipo": "aula",
+        "idSalon": "A103",
+        "nombreSalon": "Aula A-103",
+        "capacidad": 40,
+        "disponible": true
+    },
+    {
+        "tipo": "aula",
+        "idSalon": "A104",
+        "nombreSalon": "Aula A-201",
+        "capacidad": 45,
+        "disponible": true
+    },
+    {
+        "tipo": "laboratorio",
+        "idSalon": "LAB1",
+        "nombreSalon": "Laboratorio de Computación 1",
+        "capacidad": 35,
+        "disponible": true,
+        "tiposEquipos": [
+            "Computadoras"
+        ],
+        "cantidadEquipos": 35
+    },
+    {
+        "tipo": "laboratorio",
+        "idSalon": "LAB2",
+        "nombreSalon": "Laboratorio de Computación 2",
+        "capacidad": 35,
+        "disponible": true,
+        "tiposEquipos": [
+            "Computadoras"
+        ],
+        "cantidadEquipos": 35
+    }
+]

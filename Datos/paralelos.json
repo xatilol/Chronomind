@@ -1,1 +1,20 @@
-[]
+[
+    {
+        "carrera": "Software",
+        "nivel": 3,
+        "letraParalelo": "A",
+        "capacidadEstudiante": 35
+    },
+    {
+        "carrera": "Software",
+        "nivel": 3,
+        "letraParalelo": "B",
+        "capacidadEstudiante": 35
+    },
+    {
+        "carrera": "Tecnologías de la Información",
+        "nivel": 3,
+        "letraParalelo": "A",
+        "capacidadEstudiante": 35
+    }
+]

@@ -1,1 +1,305 @@
-[]
+[
+    {
+        "idDocente": "1300000001",
+        "nombreDocente": "Carlos",
+        "apellidoDocente": "Mendoza",
+        "tituloGraduado": "Ing.",
+        "disponibilidad": [
+            {
+                "dia": "Lunes",
+                "horaInicio": 7,
+                "horaFin": 18
+            },
+            {
+                "dia": "Martes",
+                "horaInicio": 7,
+                "horaFin": 18
+            },
+            {
+                "dia": "Miércoles",
+                "horaInicio": 7,
+                "horaFin": 18
+            },
+            {
+                "dia": "Jueves",
+                "horaInicio": 7,
+                "horaFin": 18
+            },
+            {
+                "dia": "Viernes",
+                "horaInicio": 7,
+                "horaFin": 18
+            }
+        ],
+        "asignaturas": [
+            {
+                "carrera": "Software",
+                "idAsignatura": "SOF-3-03"
+            },
+            {
+                "carrera": "Software",
+                "idAsignatura": "SOF-3-04"
+            },
+            {
+                "carrera": "Tecnologías de la Información",
+                "idAsignatura": "TEC-3-04"
+            }
+        ]
+    },
+    {
+        "idDocente": "1300000002",
+        "nombreDocente": "María",
+        "apellidoDocente": "Cedeño",
+        "tituloGraduado": "Ing.",
+        "disponibilidad": [
+            {
+                "dia": "Lunes",
+                "horaInicio": 7,
+                "horaFin": 20
+            },
+            {
+                "dia": "Martes",
+                "horaInicio": 7,
+                "horaFin": 20
+            },
+            {
+                "dia": "Miércoles",
+                "horaInicio": 7,
+                "horaFin": 20
+            },
+            {
+                "dia": "Jueves",
+                "horaInicio": 7,
+                "horaFin": 20
+            }
+        ],
+        "asignaturas": [
+            {
+                "carrera": "Software",
+                "idAsignatura": "SOF-3-05"
+            },
+            {
+                "carrera": "Tecnologías de la Información",
+                "idAsignatura": "TEC-3-02"
+            }
+        ]
+    },
+    {
+        "idDocente": "1300000003",
+        "nombreDocente": "Luis",
+        "apellidoDocente": "Zambrano",
+        "tituloGraduado": "Ing.",
+        "disponibilidad": [
+            {
+                "dia": "Lunes",
+                "horaInicio": 8,
+                "horaFin": 19
+            },
+            {
+                "dia": "Martes",
+                "horaInicio": 8,
+                "horaFin": 19
+            },
+            {
+                "dia": "Miércoles",
+                "horaInicio": 8,
+                "horaFin": 19
+            },
+            {
+                "dia": "Jueves",
+                "horaInicio": 8,
+                "horaFin": 19
+            },
+            {
+                "dia": "Viernes",
+                "horaInicio": 8,
+                "horaFin": 19
+            }
+        ],
+        "asignaturas": [
+            {
+                "carrera": "Software",
+                "idAsignatura": "SOF-3-02"
+            },
+            {
+                "carrera": "Tecnologías de la Información",
+                "idAsignatura": "TEC-3-01"
+            }
+        ]
+    },
+    {
+        "idDocente": "1300000004",
+        "nombreDocente": "Andrea",
+        "apellidoDocente": "Vera",
+        "tituloGraduado": "Ing.",
+        "disponibilidad": [
+            {
+                "dia": "Martes",
+                "horaInicio": 8,
+                "horaFin": 17
+            },
+            {
+                "dia": "Miércoles",
+                "horaInicio": 8,
+                "horaFin": 17
+            },
+            {
+                "dia": "Jueves",
+                "horaInicio": 8,
+                "horaFin": 17
+            },
+            {
+                "dia": "Viernes",
+                "horaInicio": 8,
+                "horaFin": 17
+            }
+        ],
+        "asignaturas": [
+            {
+                "carrera": "Software",
+                "idAsignatura": "SOF-3-01"
+            },
+            {
+                "carrera": "Tecnologías de la Información",
+                "idAsignatura": "TEC-3-05"
+            }
+        ]
+    },
+    {
+        "idDocente": "1300000005",
+        "nombreDocente": "Jorge",
+        "apellidoDocente": "Loor",
+        "tituloGraduado": "Ing.",
+        "disponibilidad": [
+            {
+                "dia": "Lunes",
+                "horaInicio": 7,
+                "horaFin": 16
+            },
+            {
+                "dia": "Martes",
+                "horaInicio": 7,
+                "horaFin": 16
+            },
+            {
+                "dia": "Miércoles",
+                "horaInicio": 7,
+                "horaFin": 16
+            },
+            {
+                "dia": "Jueves",
+                "horaInicio": 7,
+                "horaFin": 16
+            },
+            {
+                "dia": "Viernes",
+                "horaInicio": 7,
+                "horaFin": 16
+            }
+        ],
+        "asignaturas": [
+            {
+                "carrera": "Software",
+                "idAsignatura": "SOF-3-04"
+            },
+            {
+                "carrera": "Tecnologías de la Información",
+                "idAsignatura": "TEC-3-03"
+            }
+        ]
+    },
+    {
+        "idDocente": "1300000006",
+        "nombreDocente": "Patricia",
+        "apellidoDocente": "Alcívar",
+        "tituloGraduado": "Ing.",
+        "disponibilidad": [
+            {
+                "dia": "Lunes",
+                "horaInicio": 9,
+                "horaFin": 20
+            },
+            {
+                "dia": "Martes",
+                "horaInicio": 9,
+                "horaFin": 20
+            },
+            {
+                "dia": "Miércoles",
+                "horaInicio": 9,
+                "horaFin": 20
+            },
+            {
+                "dia": "Jueves",
+                "horaInicio": 9,
+                "horaFin": 20
+            },
+            {
+                "dia": "Viernes",
+                "horaInicio": 9,
+                "horaFin": 20
+            },
+            {
+                "dia": "Sábado",
+                "horaInicio": 7,
+                "horaFin": 13
+            }
+        ],
+        "asignaturas": [
+            {
+                "carrera": "Software",
+                "idAsignatura": "SOF-3-03"
+            },
+            {
+                "carrera": "Software",
+                "idAsignatura": "SOF-3-05"
+            },
+            {
+                "carrera": "Tecnologías de la Información",
+                "idAsignatura": "TEC-3-04"
+            }
+        ]
+    },
+    {
+        "idDocente": "1300000007",
+        "nombreDocente": "Diego",
+        "apellidoDocente": "Párraga",
+        "tituloGraduado": "Ing.",
+        "disponibilidad": [
+            {
+                "dia": "Lunes",
+                "horaInicio": 7,
+                "horaFin": 18
+            },
+            {
+                "dia": "Martes",
+                "horaInicio": 7,
+                "horaFin": 18
+            },
+            {
+                "dia": "Miércoles",
+                "horaInicio": 7,
+                "horaFin": 18
+            },
+            {
+                "dia": "Sábado",
+                "horaInicio": 7,
+                "horaFin": 13
+            }
+        ],
+        "asignaturas": [
+            {
+                "carrera": "Tecnologías de la Información",
+                "idAsignatura": "TEC-3-02"
+            },
+            {
+                "carrera": "Tecnologías de la Información",
+                "idAsignatura": "TEC-3-05"
+            },
+            {
+                "carrera": "Tecnologías de la Información",
+                "idAsignatura": "TEC-3-03"
+            }
+        ]
+    }
+]
