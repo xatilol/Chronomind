@@ -7,21 +7,14 @@ from ui.base import FUENTE, GrillaHorario, Pantalla, TablaObjetos, entero
 
 # Herencia
 # Polimorfismo
-# Patrón de comportamiento: Memento
-# Clase hija de Pantalla: edición manual de un horario (guardar, descartar y volver).
+# Patrón Memento
+# Edición manual de un horario: guardar, descartar y volver
 class PantallaEditor(Pantalla):
-    # Constructor
-    # Herencia
-    # Inyección de dependencias
-    # Constructor: llama al de Pantalla y recibe el horario a editar.
     def __init__(self, app, marco, fachada, horario):
-        # Herencia: llama al constructor de la clase padre
         super().__init__(app, marco, fachada)
         self.editor = fachada.iniciarEdicion(horario)
         self.horario = horario
 
-    # Polimorfismo
-    # Método que sobrescribe el abstracto: dibuja la grilla, la lista de clases y el formulario.
     def construir(self):
         h = self.horario
         self.titulo("Modificar horario manualmente",
@@ -68,15 +61,12 @@ class PantallaEditor(Pantalla):
         ttk.Button(botones, text="Descartar cambios", command=self.descartar).pack(side="right", padx=6)
         self.refrescar()
 
-    # Encapsulamiento
-    # Método privado que crea una etiqueta con una lista desplegable.
     def __combo(self, padre, texto, fila, valores, ancho):
         ttk.Label(padre, text=texto, font=FUENTE).grid(row=fila, column=0, sticky="w", pady=3, padx=(0, 8))
         combo = ttk.Combobox(padre, state="readonly", values=valores, width=ancho)
         combo.grid(row=fila, column=1, sticky="w", pady=3)
         return combo
 
-    # Método que carga docentes y salones aptos al elegir una materia.
     def alElegirMateria(self):
         asignatura = self.materias[self.cmbMateria.get()]
         self.docentes = {f"{d.nombreCompleto} ({d.idDocente})": d
@@ -90,7 +80,6 @@ class PantallaEditor(Pantalla):
         self.cmbDocente.set(next(iter(self.docentes), ""))
         self.cmbSalon.set(next(iter(self.salones), ""))
 
-    # Método que redibuja la grilla y las tablas.
     def refrescar(self):
         self.grilla.mostrar(self.horario)
         orden = {d: i for i, d in enumerate(FranjaHoraria.DIAS_SEMANA)}
@@ -103,9 +92,7 @@ class PantallaEditor(Pantalla):
         self.estado.config(text="● Cambios sin guardar" if self.editor.hayCambios else "Sin cambios pendientes",
                            foreground=tema.ROJO_TEXTO if self.editor.hayCambios else tema.VERDE)
 
-    # Método que añade la clase del formulario al horario.
     def anadir(self):
-        # Función interna: ejecuta la operación y muestra los errores de validación.
         def accion():
             if not self.cmbMateria.get() or not self.cmbDocente.get() or not self.cmbSalon.get():
                 raise ValueError("Elija materia, docente y salón (la materia debe tener docente y salón aptos).")
@@ -116,7 +103,6 @@ class PantallaEditor(Pantalla):
             self.refrescar()
         self.intentar(accion)
 
-    # Método que quita la clase seleccionada.
     def quitar(self):
         clase = self.tablaClases.seleccionado()
         if clase is None:
@@ -124,15 +110,11 @@ class PantallaEditor(Pantalla):
             return
         self.intentar(lambda: (self.editor.quitarClase(clase), self.refrescar()))
 
-    # Patrón de comportamiento: Memento
-    # Método que guarda los cambios del horario.
     def guardar(self):
         self.editor.guardar()
         self.refrescar()
         messagebox.showinfo("Guardado", "El horario se guardó correctamente.")
 
-    # Patrón de comportamiento: Memento
-    # Método que descarta los cambios sin guardar.
     def descartar(self):
         if not self.editor.hayCambios:
             return
@@ -140,8 +122,6 @@ class PantallaEditor(Pantalla):
             self.editor.descartar()
             self.refrescar()
 
-    # Patrón de comportamiento: Memento
-    # Método que vuelve a la lista de horarios (pregunta si hay cambios sin guardar).
     def volver(self):
         if self.editor.hayCambios:
             decision = messagebox.askyesnocancel("Cambios sin guardar", "¿Guardar los cambios antes de salir?")

@@ -20,7 +20,7 @@ SELECCION = "#1D4ED8"
 FUENTE_NUMERO = ("Consolas", 22, "bold")
 
 
-# Función que indica si el sistema permite animaciones (equivale a prefers-reduced-motion en Windows).
+# Equivale a prefers-reduced-motion: consulta si Windows tiene las animaciones desactivadas
 def animaciones_permitidas():
     if sys.platform.startswith("win"):
         try:
@@ -34,7 +34,6 @@ def animaciones_permitidas():
     return True
 
 
-# Función que aplica el tema oscuro a la ventana y a todos los widgets ttk.
 def aplicar(ventana):
     ventana.configure(bg=FONDO)
     e = ttk.Style()

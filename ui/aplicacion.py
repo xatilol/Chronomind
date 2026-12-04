@@ -24,11 +24,8 @@ PANTALLAS = {
 
 
 # Inyección de dependencias
-# Clase principal de la interfaz: crea la ventana y cambia entre pantallas.
+# Ventana principal: cambia de pantalla y refresca las métricas cada INTERVALO_S segundos
 class Aplicacion:
-    # Constructor
-    # Inyección de dependencias
-    # Constructor: recibe la ventana y la fachada, y abre el login.
     def __init__(self, ventana, fachada):
         self.ventana = ventana
         self.fachada = fachada
@@ -47,11 +44,8 @@ class Aplicacion:
         self.mostrar("login")
         self.__ciclo()
 
-    # Encapsulamiento
-    # Método estático privado que abre la ventana maximizada.
     @staticmethod
     def __maximizar(ventana):
-        """Abre la ventana a pantalla completa (maximizada, con la barra de tareas visible)."""
         try:
             ventana.state("zoomed")  # Windows
         except Exception:
@@ -60,9 +54,6 @@ class Aplicacion:
             except Exception:
                 pass
 
-    # Polimorfismo
-    # Inyección de dependencias
-    # Método que reemplaza la pantalla actual por otra, pasándole la fachada.
     def mostrar(self, nombre, **opciones):
         if self.__marco is not None:
             self.__marco.destroy()
@@ -72,14 +63,12 @@ class Aplicacion:
         self.__pantalla.construir()
         self.__aplicarResumen()
 
-    # Método privado que se repite cada INTERVALO_S segundos para refrescar los datos en su lugar.
     def __ciclo(self):
         # PUNTO DE CONEXIÓN WebSocket/SSE: aquí se reemplazaría la lectura local por los mensajes del servidor
         # (cada mensaje debería terminar llamando a self.__aplicarResumen con los datos recibidos).
         self.__aplicarResumen()
         self.ventana.after(INTERVALO_S * 1000, self.__ciclo)
 
-    # Método privado que lee el resumen, actualiza el encabezado, el banner de incidente y la pantalla visible.
     def __aplicarResumen(self):
         gestor = self.fachada.gestor
         self.__encabezado.establecerSesion(f"Sesión: {gestor.usuario}" if gestor else "Sin sesión")
@@ -101,12 +90,10 @@ class Aplicacion:
         if self.__pantalla is not None:
             self.__pantalla.alActualizarMetricas(datos)
 
-    # Método privado que quita el banner de incidente si estaba visible.
     def __ocultarBanner(self):
         if self.__bannerVisible:
             self.__banner.pack_forget()
             self.__bannerVisible = False
 
-    # Método privado que lleva a la lista de horarios, donde se pueden revisar y corregir los choques.
     def __investigar(self):
         self.mostrar("horarios")

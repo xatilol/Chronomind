@@ -5,10 +5,8 @@ from ui.base import Pantalla, SelectorCarreraNivel, TablaObjetos, entero
 
 # Herencia
 # Polimorfismo
-# Clase hija de Pantalla: gestión de paralelos.
+# Gestión de paralelos
 class PantallaParalelos(Pantalla):
-    # Polimorfismo
-    # Método que sobrescribe el abstracto: dibuja la tabla y el formulario de paralelos.
     def construir(self):
         self.titulo("Paralelos", "Cada paralelo de un semestre recibirá su propio horario.")
         self.selector = SelectorCarreraNivel(self.marco, self.fachada.carreras(), self.recargar)
@@ -27,14 +25,11 @@ class PantallaParalelos(Pantalla):
         ttk.Button(botones, style="Acento.TButton", text="Añadir paralelo", command=self.anadir).pack(side="right", padx=8)
         self.recargar()
 
-    # Método que recarga la tabla con los paralelos del semestre.
     def recargar(self):
         paralelos = self.fachada.paralelosDe(self.selector.carrera(), self.selector.nivel())
         self.tabla.cargar(paralelos, lambda p: (p.letraParalelo, p.capacidadEstudiante))
 
-    # Método que añade un paralelo.
     def anadir(self):
-        # Función interna: ejecuta la operación y muestra los errores de validación.
         def accion():
             self.fachada.agregarParalelo(self.selector.carrera(), self.selector.nivel(),
                                          self.entradaLetra.get(), entero(self.entradaCapacidad.get(), "La capacidad"))
@@ -42,7 +37,6 @@ class PantallaParalelos(Pantalla):
             self.recargar()
         self.intentar(accion)
 
-    # Método que elimina el paralelo elegido.
     def eliminar(self):
         p = self.tabla.seleccionado()
         if p is None:

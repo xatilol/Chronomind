@@ -6,10 +6,8 @@ from ui.base import Pantalla, TablaObjetos, entero
 
 # Herencia
 # Polimorfismo
-# Clase hija de Pantalla: gestión de aulas y laboratorios.
+# Gestión de aulas y laboratorios
 class PantallaSalones(Pantalla):
-    # Polimorfismo
-    # Método que sobrescribe el abstracto: dibuja la tabla y el formulario de salones.
     def construir(self):
         self.titulo("Salones y laboratorios", "Los laboratorios se usan en las materias que lo requieren.")
         columnas = [("Tipo", 90), ("Código", 80), ("Nombre", 200), ("Capacidad", 80),
@@ -40,15 +38,12 @@ class PantallaSalones(Pantalla):
         ttk.Button(botones, style="Acento.TButton", text="Añadir", command=self.anadir).pack(side="right")
         self.recargar()
 
-    # Método que habilita los campos de equipos solo para laboratorios.
     def alternarCamposLab(self):
         estado = "normal" if self.cmbTipo.get() == "Laboratorio" else "disabled"
         self.entradaTipos.config(state=estado)
         self.entradaCantidad.config(state=estado)
 
-    # Método que recarga la tabla con los salones.
     def recargar(self):
-        # Función interna: arma los valores de una fila de la tabla.
         def fila(s):
             detalle = "-"
             if s.tipo == "laboratorio":
@@ -57,9 +52,7 @@ class PantallaSalones(Pantalla):
                     "Sí" if s.disponible else "No")
         self.tabla.cargar(self.fachada.salones(), fila)
 
-    # Método que añade un aula o laboratorio.
     def anadir(self):
-        # Función interna: ejecuta la operación y muestra los errores de validación.
         def accion():
             datos = {"tipo": self.cmbTipo.get().lower(), "idSalon": self.entradaId.get(),
                      "nombreSalon": self.entradaNombre.get(),
@@ -73,7 +66,6 @@ class PantallaSalones(Pantalla):
             self.recargar()
         self.intentar(accion)
 
-    # Método que activa o desactiva el salón elegido.
     def alternar(self):
         s = self.tabla.seleccionado()
         if s is None:
@@ -82,7 +74,6 @@ class PantallaSalones(Pantalla):
         self.fachada.alternarDisponibilidad(s)
         self.recargar()
 
-    # Método que elimina el salón elegido.
     def eliminar(self):
         s = self.tabla.seleccionado()
         if s is None:

@@ -7,10 +7,8 @@ from ui.base import FUENTE, Pantalla, SelectorCarreraNivel, TablaObjetos, entero
 
 # Herencia
 # Polimorfismo
-# Clase hija de Pantalla: gestión de docentes, disponibilidad y materias que imparten.
+# Gestión de docentes, su disponibilidad y las materias que imparten
 class PantallaDocentes(Pantalla):
-    # Polimorfismo
-    # Método que sobrescribe el abstracto: dibuja la tabla y el formulario de docentes.
     def construir(self):
         self.titulo("Docentes", "Registre al docente, su disponibilidad y las materias (carrera y semestre) que imparte. "
                                 "Si la cédula ya existe, se actualizan sus datos.")
@@ -65,12 +63,10 @@ class PantallaDocentes(Pantalla):
         self.recargarAsignaturas()
         self.recargar()
 
-    # Método que recarga la tabla con los docentes.
     def recargar(self):
         self.tabla.cargar(self.fachada.docentes(),
                           lambda d: (d.idDocente, d.nombreCompleto, d.tituloGraduado, len(d.asignaturasImparte)))
 
-    # Método que muestra las materias del semestre elegido.
     def recargarAsignaturas(self):
         self.asignaturasMostradas = self.selector.carrera().mostrarMallaCurricular().consultarAsignaturasNivel(
             self.selector.nivel())
@@ -78,14 +74,12 @@ class PantallaDocentes(Pantalla):
         for a in self.asignaturasMostradas:
             self.listaAsignaturas.insert("end", a.nombreAsignatura)
 
-    # Método que muestra las materias ya vinculadas al docente.
     def refrescarVinculos(self):
         self.listaVinculos.delete(0, "end")
         for carrera, a in self.vinculos:
             nivel = carrera.mostrarMallaCurricular().nivelDe(a)
             self.listaVinculos.insert("end", f"{carrera.nombre} · S{nivel} · {a.nombreAsignatura}")
 
-    # Método que vincula las materias seleccionadas al docente.
     def vincular(self):
         for i in self.listaAsignaturas.curselection():
             par = (self.selector.carrera(), self.asignaturasMostradas[i])
@@ -93,13 +87,11 @@ class PantallaDocentes(Pantalla):
                 self.vinculos.append(par)
         self.refrescarVinculos()
 
-    # Método que quita las materias seleccionadas al docente.
     def desvincular(self):
         for i in sorted(self.listaVinculos.curselection(), reverse=True):
             del self.vinculos[i]
         self.refrescarVinculos()
 
-    # Método que limpia el formulario.
     def limpiar(self):
         for e in (self.entradaCedula, self.entradaNombre, self.entradaApellido, self.entradaTitulo):
             e.delete(0, "end")
@@ -110,7 +102,6 @@ class PantallaDocentes(Pantalla):
         self.vinculos = []
         self.refrescarVinculos()
 
-    # Método que pasa los datos del docente elegido al formulario.
     def cargarFormulario(self):
         d = self.tabla.seleccionado()
         if d is None:
@@ -129,9 +120,7 @@ class PantallaDocentes(Pantalla):
         self.vinculos = [(r["carrera"], r["asignatura"]) for r in d.asignaturasImparte]
         self.refrescarVinculos()
 
-    # Método que guarda el docente (nuevo o existente).
     def guardar(self):
-        # Función interna: ejecuta la operación y muestra los errores de validación.
         def accion():
             bloques = [{"dia": dia, "horaInicio": entero(ini.get(), "La hora de inicio"),
                         "horaFin": entero(fin.get(), "La hora de fin")}
@@ -143,7 +132,6 @@ class PantallaDocentes(Pantalla):
             self.recargar()
         self.intentar(accion)
 
-    # Método que elimina el docente elegido.
     def eliminar(self):
         d = self.tabla.seleccionado()
         if d is None:

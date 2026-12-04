@@ -7,7 +7,7 @@ from ui.monitor import Mosaico
 
 # Herencia
 # Polimorfismo
-# Clase hija de Pantalla: menú principal con la franja de métricas y los accesos a cada módulo.
+# Menú principal con las tarjetas de métricas
 class PantallaMenu(Pantalla):
     OPCIONES = [
         ("Crear horario automático", "generar"),
@@ -23,8 +23,6 @@ class PantallaMenu(Pantalla):
                 ("faltantes", "Horas por ubicar"), ("choques", "Choques"),
                 ("docentes", "Docentes"), ("salonesActivos", "Salones activos")]
 
-    # Polimorfismo
-    # Método que sobrescribe el abstracto: dibuja las tarjetas de métricas, los botones y los avisos.
     def construir(self):
         self.titulo("Menú principal", f"Sesión: {self.fachada.gestor.nombre} ({self.fachada.gestor.usuario})")
         franja = ttk.Frame(self.marco)
@@ -48,7 +46,6 @@ class PantallaMenu(Pantalla):
                       text="Al cargar los datos se omitió:\n" + "\n".join(avisos[:5])).pack(pady=10)
         self.alActualizarMetricas(self.fachada.resumenOperativo())
 
-    # Método privado que decide el estado de una tarjeta según umbrales: 0 faltantes = OK, 0 choques = OK.
     @staticmethod
     def __estado(clave, valor):
         if clave == "faltantes":
@@ -57,13 +54,10 @@ class PantallaMenu(Pantalla):
             return "ok" if valor == 0 else "critico"
         return "neutro"
 
-    # Polimorfismo
-    # Método que sobrescribe el de Pantalla: cambia los números de las tarjetas en su lugar.
     def alActualizarMetricas(self, datos):
         for clave, mosaico in self.mosaicos.items():
             mosaico.actualizar(datos[clave], self.__estado(clave, datos[clave]))
 
-    # Método que cierra la sesión y vuelve al login.
     def cerrarSesion(self):
         self.fachada.cerrarSesion()
         self.app.mostrar("login")
