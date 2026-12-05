@@ -45,4 +45,3 @@ if __name__ == "__main__":
     ventana = tk.Tk()
     Aplicacion(ventana, construir_fachada())
     ventana.mainloop()
-
