@@ -70,3 +70,4 @@ class PantallaGenerar(Pantalla):
                 texto += "\nTodas las materias quedaron completas y sin choques."
             self.escribir(texto)
         self.intentar(accion)
+        
