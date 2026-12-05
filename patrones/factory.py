@@ -3,6 +3,9 @@ from dominio.laboratorio import Laboratorio
 from dominio.salon import Aula
 
 
+# Patrón creacional: Factory
+# SOLID - O: abierto a extensión, cerrado a modificación
+# Clase Factory: crea el salón correcto (aula o laboratorio) según su tipo.
 class FabricaSalones:
     """Factory: crea el salón correcto según su tipo (abierta a nuevos tipos)."""
 
@@ -13,10 +16,16 @@ class FabricaSalones:
                                              d.get("disponible", True)),
     }
 
+    # Patrón creacional: Factory
+    # SOLID - O: abierto a extensión, cerrado a modificación
+    # Método de clase que registra un tipo nuevo de salón sin modificar la fábrica.
     @classmethod
     def registrar(cls, tipo, creador):
         cls.__creadores[tipo] = creador
 
+    # Patrón creacional: Factory
+    # Polimorfismo
+    # Método de clase que crea un salón a partir de un diccionario.
     @classmethod
     def crear(cls, datos):
         tipo = datos.get("tipo")
@@ -25,9 +34,14 @@ class FabricaSalones:
         return cls.__creadores[tipo](datos)
 
 
+# Patrón creacional: Factory
+# Clase Factory: crea el requisito de espacio de una materia (aula, laboratorio o virtual).
 class FabricaRequisitos:
     """Factory: crea el requisito de espacio de una asignatura."""
 
+    # Patrón creacional: Factory
+    # Polimorfismo
+    # Método estático que crea el requisito a partir de un diccionario.
     @staticmethod
     def crear(datos):
         if datos is None or datos.get("tipo", "aula") == "aula":
