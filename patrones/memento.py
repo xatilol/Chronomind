@@ -7,3 +7,4 @@ class HorarioMemento:
     @property
     def materias(self):
         return list(self.__materias)
+    
